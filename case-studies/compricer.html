@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Compricer Case Study | Sameer Mishra</title>
+<meta content="Case study: redesigning the Compricer comparison funnel." name="description">
+<link href="https://samdimmortal.github.io/Portfolio/case-studies/compricer.html" rel="canonical">
+<meta content="Compricer Case Study | Sameer Mishra" property="og:title">
+<meta content="Case study: redesigning the Compricer comparison funnel." property="og:description">
+<meta content="website" property="og:type">
+<meta content="https://samdimmortal.github.io/Portfolio/case-studies/compricer.html" property="og:url">
+<meta content="https://samdimmortal.github.io/Portfolio/assets/img/social-preview.png" property="og:image">
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..700;1,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="../assets/css/site.css" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #fcf9f8;
+            color: #1c1b1b;
+            font-family: 'Hanken Grotesk', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 32px;
+        }
+        .blueprint-container::-webkit-scrollbar {
+            height: 6px;
+        }
+        .blueprint-container::-webkit-scrollbar-thumb {
+            background: #c6c6ce;
+            border-radius: 10px;
+        }
+        body [lang="sv"] { display: none; }
+        .lang-sv [lang="sv"] { display: block; }
+        .lang-sv [lang="en"] { display: none; }
+        .lang-sv span[lang="sv"], .lang-sv a[lang="sv"], .lang-sv p[lang="sv"], .lang-sv h1[lang="sv"], .lang-sv h2[lang="sv"], .lang-sv h3[lang="sv"], .lang-sv h4[lang="sv"], .lang-sv h5[lang="sv"], .lang-sv li[lang="sv"] { display: inline; }
+        .lang-sv div[lang="sv"], .lang-sv section[lang="sv"] { display: block; }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- Top Navigation Shell -->
+<header class="bg-surface/80 backdrop-blur-md sticky top-0 z-50 border-b border-outline-variant/30">
+<nav class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto py-6">
+<a class="font-headline-md text-headline-md font-bold text-primary" href="../index.html">Sameer Mishra</a>
+<div class="hidden md:flex items-center gap-10">
+<div class="flex items-center gap-4 mr-4 pr-6 border-r border-outline-variant/30 font-label-md text-label-md">
+<button class="hover:text-primary transition-colors cursor-pointer" id="btn-en" onclick="document.body.classList.remove('lang-sv')" style="font-weight: 700; color: rgb(24, 36, 66);">EN</button>
+<span class="text-outline-variant">|</span>
+<button class="hover:text-primary transition-colors cursor-pointer" id="btn-sv" onclick="document.body.classList.add('lang-sv')" style="font-weight: 400; color: inherit;">SV</button>
+</div>
+<a class="text-primary border-b-2 border-primary pb-1 font-body-md text-body-md cursor-pointer transition-all active:scale-95" href="../work.html">Work</a>
+<a class="text-on-surface-variant hover:text-primary transition-opacity duration-300 font-body-md text-body-md cursor-pointer transition-all active:scale-95" href="../about.html">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-opacity duration-300 font-body-md text-body-md cursor-pointer transition-all active:scale-95" href="../process.html">Process</a>
+<a class="text-on-surface-variant hover:text-primary transition-opacity duration-300 font-body-md text-body-md cursor-pointer transition-all active:scale-95" href="../leadership.html">Leadership</a>
+<a class="bg-primary text-on-primary px-6 py-2 rounded-sm font-label-md text-label-md hover:opacity-90 transition-all active:scale-95" href="../about.html">Get in touch</a>
+</div>
+<!-- Mobile Menu Placeholder -->
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-gutter overflow-x-hidden">
+<!-- Hero Section -->
+<section class="mt-20 mb-section-gap">
+<div class="max-w-4xl">
+<p class="font-label-md text-label-md text-primary uppercase tracking-widest mb-4">
+<span lang="en">Case Study: Fintech Optimization</span>
+<span lang="sv">Case Study: Fintech-optimering</span>
+</p>
+<h1 class="font-display-lg text-display-lg text-primary mb-8">
+<span lang="en">Compricer: Redefining Trust in Personal Finance.</span>
+<span lang="sv">Compricer: Att omdefiniera förtroende inom privatekonomi.</span>
+</h1>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 py-8 border-y border-outline-variant/30">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">
+<span lang="en">Role</span>
+<span lang="sv">Roll</span>
+</p>
+<p class="font-body-md text-body-md font-bold"><span lang="en">Senior Product Manager (Design) &amp; Lead UI/UX Specialist</span>
+<span lang="sv">Senior Produktchef (Design) &amp; Huvudansvarig UI/UX-specialist</span></p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">
+<span lang="en">Reach</span>
+<span lang="sv">Räckvidd</span>
+</p>
+<p class="font-body-md text-body-md font-bold">1.4 Million Users</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">
+<span lang="en">Timeline</span>
+<span lang="sv">Tidslinje</span>
+</p>
+<p class="font-body-md text-body-md font-bold">05/2022 – 11/2024<br/><span class="font-caption text-caption font-normal text-on-surface-variant">Compricer AB — Schibsted Group</span></p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">
+<span lang="en">Industry</span>
+<span lang="sv">Bransch</span>
+</p>
+<p class="font-body-md text-body-md font-bold">
+<span lang="en">Fintech / Marketplace</span>
+<span lang="sv">Fintech / Marknadsplats</span>
+</p>
+</div>
+</div>
+</div>
+<div class="mt-16 w-full aspect-[21/9] bg-surface-container-low overflow-hidden rounded-sm relative">
+<img loading="lazy" alt="Compricer Project Context" class="w-full h-full object-cover grayscale-[0.2]" src="../assets/img/compricer-context.webp"/>
+</div>
+</section>
+<!-- Executive Summary / Sammanfattning -->
+<section class="mb-section-gap editorial-grid">
+<div class="col-span-12 md:col-span-4">
+<h2 class="font-headline-md text-headline-md text-primary">
+<span lang="en">Executive Summary</span>
+<span lang="sv">Sammanfattning</span>
+</h2>
+</div>
+<div class="col-span-12 md:col-span-8 space-y-8">
+<div>
+<h3 class="font-headline-sm text-headline-sm mb-4">
+<span lang="en">The Challenge</span>
+<span lang="sv">Utmaningen</span>
+</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+<span lang="en">Despite being a market leader, Compricer faced a plateau in conversion rates. Modernizing the user journey required balancing a deep-rooted legacy of trust with the speed and frictionlessness expected of contemporary digital services. The primary hurdle was a high drop-off rate during complex multi-step insurance and loan funnels.</span>
+<span lang="sv">Trots att Compricer var marknadsledande stagnerade konverteringsgraden. Att modernisera användarresan krävde en balansgång mellan ett djupt rotat förtroendearv och den snabbhet och smidighet som förväntas av dagens digitala tjänster. Det största hindret var en hög drop-off-frekvens i komplexa flerstegstrattar för försäkringar och lån.</span>
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-element-gap">
+<div class="p-8 bg-white border border-outline-variant/30 rounded-sm">
+<h4 class="font-label-md text-label-md text-primary uppercase mb-4">
+<span lang="en">My Role &amp; Team</span>
+<span lang="sv">Min roll &amp; Team</span>
+</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+<span lang="en">I led the design strategy and service architecture, working closely with the CTO, Head of Product, and a cross-functional team of 12 engineers. I acted as the bridge between business KPIs and user-centricity.</span>
+<span lang="sv">Jag ledde designstrategin och tjänstearkitekturen i nära samarbete med CTO, produktchef och ett tvärfunktionellt team på 12 utvecklare. Jag fungerade som bryggan mellan affärsmål och användarfokus.</span>
+</p>
+</div>
+<div class="p-8 bg-primary text-on-primary rounded-sm shadow-xl">
+<h4 class="font-label-md text-label-md text-on-primary-container uppercase mb-4">
+<span lang="en">Key Outcomes</span>
+<span lang="sv">Huvudsakliga resultat</span>
+</h4>
+<ul class="space-y-3"><li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-sm mt-1">check_circle</span>
+<span class="font-body-md text-body-md" lang="en">60% Revenue Increase via Funnel Optimization</span>
+<span class="font-body-md text-body-md" lang="sv">60% intäktsökning genom trattoptimering</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-sm mt-1">check_circle</span>
+<span class="font-body-md text-body-md" lang="en">24% Reduction in Funnel Complexity</span>
+<span class="font-body-md text-body-md" lang="sv">24% minskad komplexitet i flödena</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-sm mt-1">check_circle</span>
+<span class="font-body-md text-body-md" lang="en">11% Increase in Overall Conversion</span>
+<span class="font-body-md text-body-md" lang="sv">11% ökning i total konvertering</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-sm mt-1">check_circle</span>
+<span class="font-body-md text-body-md" lang="en">Unified Design System Adopted</span>
+<span class="font-body-md text-body-md" lang="sv">Införande av enhetligt designsystem</span>
+</li></ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Business Discovery / Affärsanalys -->
+<section class="mb-section-gap">
+<div class="mb-12">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">
+<span lang="en">Business Discovery</span>
+<span lang="sv">Affärsanalys</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+<span lang="en">Aligning organizational silos toward a unified customer outcome through rigorous stakeholder mapping.</span>
+<span lang="sv">Att samordna organisatoriska silos mot ett enhetligt kundresultat genom noggrann intressentkartläggning.</span>
+</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-element-gap items-start">
+<!-- Stakeholder Map -->
+<div class="lg:col-span-1 bg-surface-container-low p-8 rounded-sm">
+<h4 class="font-label-md text-label-md text-primary uppercase mb-8">
+<span lang="en">Stakeholder Map</span>
+<span lang="sv">Intressentkarta</span>
+</h4>
+<div class="space-y-6 relative">
+<div class="absolute left-4 top-4 bottom-4 w-px bg-outline-variant/50"></div>
+<div class="relative pl-10">
+<div class="absolute left-2.5 top-2 w-3 h-3 rounded-full bg-primary"></div>
+<p class="font-body-md text-body-md font-bold">
+<span lang="en">Executive Council</span>
+<span lang="sv">Ledningsgrupp</span>
+</p>
+<p class="font-caption text-caption text-on-surface-variant">
+<span lang="en">CEO, CFO, CTO - Focus: Long-term ROI &amp; Market Positioning.</span>
+<span lang="sv">CEO, CFO, CTO - Fokus: Långsiktig ROI &amp; marknadspositionering.</span>
+</p>
+</div>
+<div class="relative pl-10">
+<div class="absolute left-2.5 top-2 w-3 h-3 rounded-full bg-primary/60"></div>
+<p class="font-body-md text-body-md font-bold">
+<span lang="en">Product Streams</span>
+<span lang="sv">Produktströmmar</span>
+</p>
+<p class="font-caption text-caption text-on-surface-variant">
+<span lang="en">Vertical Leads (Insurance, Loans) - Focus: Conversion &amp; Funnel Velocity.</span>
+<span lang="sv">Vertikala ledare (Försäkring, Lån) - Fokus: Konvertering &amp; flödeshastighet.</span>
+</p>
+</div>
+</div>
+</div>
+<!-- Business Goals Table -->
+<div class="lg:col-span-2 overflow-x-auto">
+<table class="w-full border-collapse">
+<thead>
+<tr class="bg-surface-container-high text-left">
+<th class="p-4 font-label-md text-label-md text-primary border border-outline-variant/30">
+<span lang="en">Strategic Pillar</span>
+<span lang="sv">Strategisk pelare</span>
+</th>
+<th class="p-4 font-label-md text-label-md text-primary border border-outline-variant/30">
+<span lang="en">Business Objective</span>
+<span lang="sv">Affärsmål</span>
+</th>
+<th class="p-4 font-label-md text-label-md text-primary border border-outline-variant/30">
+<span lang="en">Primary KPI</span>
+<span lang="sv">Primär KPI</span>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="p-4 font-body-md text-body-md border border-outline-variant/30">
+<span lang="en">Efficiency</span>
+<span lang="sv">Effektivitet</span>
+</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant border border-outline-variant/30">
+<span lang="en">Reduce manual data entry via BankID integration</span>
+<span lang="sv">Minska manuell datainmatning via BankID-integration</span>
+</td>
+<td class="p-4 font-body-md text-body-md font-bold text-primary border border-outline-variant/30">-15% Time-to-Submit</td>
+</tr>
+<tr class="bg-surface-container-lowest">
+<td class="p-4 font-body-md text-body-md border border-outline-variant/30">
+<span lang="en">Trust</span>
+<span lang="sv">Förtroende</span>
+</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant border border-outline-variant/30">
+<span lang="en">Enhance clarity of comparison metrics</span>
+<span lang="sv">Förbättra tydligheten i jämförelsemått</span>
+</td>
+<td class="p-4 font-body-md text-body-md font-bold text-primary border border-outline-variant/30">+10% User Satisfaction Score</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- User Research / Användarresearch -->
+<section class="mb-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div class="max-w-2xl">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">
+<span lang="en">Evidence-Based Insights</span>
+<span lang="sv">Evidensbaserade insikter</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+<span lang="en">Moving from assumptions to evidence through a mixed-methods research strategy including 40+ moderated usability tests and deep GA4 funnel analysis.</span>
+<span lang="sv">Vi gick från antaganden till evidens genom en forskningsstrategi med blandade metoder, inklusive 40+ modererade användningstester och djupgående GA4-trattanalys.</span>
+</p>
+</div>
+<div class="flex gap-4">
+<div class="bg-surface-container-high px-4 py-2 rounded-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">analytics</span>
+<span class="font-label-md text-label-md">
+<span lang="en">Analytics Deep Dive</span>
+<span lang="sv">Analys-djupdykning</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Persona Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-element-gap mb-16">
+<!-- Persona 1 -->
+<div class="bg-white border border-outline-variant/30 rounded-sm grid grid-cols-1 lg:grid-cols-3 overflow-hidden">
+<div class="p-6 bg-surface-container-low flex flex-col items-center justify-center text-center">
+<div class="w-24 h-24 rounded-full bg-outline-variant/50 mb-4 overflow-hidden">
+<img loading="lazy" alt="Anna Persona" class="w-full h-full object-cover" src="../assets/img/compricer-persona-anna.webp"/>
+</div>
+<h5 class="font-headline-sm text-headline-sm text-primary">Anna</h5>
+<p class="font-caption text-caption text-on-surface-variant">
+<span lang="en">34, Financial Controller</span>
+<span lang="sv">34, Ekonomiansvarig</span>
+</p>
+</div>
+<div class="p-6 col-span-2 space-y-4">
+<div>
+<p class="font-label-md text-label-md text-primary uppercase">
+<span lang="en">Pain Points</span>
+<span lang="sv">Problemområden</span>
+</p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+<span lang="en">Lack of transparency in fee structures; overwhelming choices without guidance.</span>
+<span lang="sv">Brist på transparens i avgiftsstrukturer; överväldigande antal val utan vägledning.</span>
+</p>
+</div>
+<div class="pt-4 border-t border-outline-variant/30">
+<p class="font-label-md text-label-md text-primary uppercase">
+<span lang="en">Opportunities</span>
+<span lang="sv">Möjligheter</span>
+</p>
+<p class="font-body-md text-body-md text-on-surface-variant font-medium">
+<span lang="en">Introduce "Smart Filters" and comparative summaries to reduce cognitive load.</span>
+<span lang="sv">Inför "Smarta filter" och jämförande sammanfattningar för att minska kognitiv belastning.</span>
+</p>
+</div>
+</div>
+</div>
+<!-- Persona 2 -->
+<div class="bg-white border border-outline-variant/30 rounded-sm grid grid-cols-1 lg:grid-cols-3 overflow-hidden">
+<div class="p-6 bg-surface-container-low flex flex-col items-center justify-center text-center">
+<div class="w-24 h-24 rounded-full bg-outline-variant/50 mb-4 overflow-hidden">
+<img loading="lazy" alt="Johan Persona" class="w-full h-full object-cover" src="../assets/img/compricer-persona-johan.webp"/>
+</div>
+<h5 class="font-headline-sm text-headline-sm text-primary">Johan</h5>
+<p class="font-caption text-caption text-on-surface-variant">
+<span lang="en">49, Small Business Owner</span>
+<span lang="sv">49, Småföretagare</span>
+</p>
+</div>
+<div class="p-6 col-span-2 space-y-4">
+<div>
+<p class="font-label-md text-label-md text-primary uppercase">
+<span lang="en">Pain Points</span>
+<span lang="sv">Problemområden</span>
+</p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+<span lang="en">Repetitive data entry; mobile interface feels 'clunky' for complex tasks.</span>
+<span lang="sv">Repetitiv datainmatning; det mobila gränssnittet känns "klumpigt" för komplexa uppgifter.</span>
+</p>
+</div>
+<div class="pt-4 border-t border-outline-variant/30">
+<p class="font-label-md text-label-md text-primary uppercase">
+<span lang="en">Opportunities</span>
+<span lang="sv">Möjligheter</span>
+</p>
+<p class="font-body-md text-body-md text-on-surface-variant font-medium">
+<span lang="en">Implement BankID pre-fill and a "Save for later" feature.</span>
+<span lang="sv">Implementera BankID-förifyllnad och en "Spara till senare"-funktion.</span>
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Service Blueprint Section / Tjänsteblueprint -->
+<section class="mb-section-gap">
+<div class="mb-12">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">
+<span lang="en">Service Blueprint: Future State</span>
+<span lang="sv">Tjänsteblueprint: Framtida läge</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+<span lang="en">Architecting the end-to-end service experience, ensuring that every digital touchpoint is supported by robust backend.</span>
+<span lang="sv">Arkitektur av hela tjänsteupplevelsen, för att säkerställa att varje digital kontaktpunkt stöds av en robust backend.</span>
+</p>
+</div>
+<div class="blueprint-container overflow-x-auto pb-8">
+<div class="min-w-[1200px] grid grid-rows-4 gap-px bg-outline-variant/30 border border-outline-variant/30 rounded-sm">
+<!-- Customer Row -->
+<div class="grid grid-cols-[200px_1fr] bg-white">
+<div class="p-6 bg-surface-container-low font-label-md text-label-md text-primary border-r border-outline-variant/30 flex items-center">
+<span lang="en">Customer Actions</span>
+<span lang="sv">Kundens handlingar</span>
+</div>
+<div class="p-6 flex justify-around items-center">
+<div class="w-48 p-4 bg-white border border-primary rounded-sm text-center font-caption text-caption">
+<span lang="en">Launches Comparison</span>
+<span lang="sv">Startar jämförelse</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">arrow_forward</span>
+<div class="w-48 p-4 bg-white border border-primary rounded-sm text-center font-caption text-caption">
+<span lang="en">Authenticates via BankID</span>
+<span lang="sv">Autentiserar via BankID</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">arrow_forward</span>
+<div class="w-48 p-4 bg-white border border-primary rounded-sm text-center font-caption text-caption">
+<span lang="en">Reviews Personalized Offer</span>
+<span lang="sv">Granskar personligt erbjudande</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">arrow_forward</span>
+<div class="w-48 p-4 bg-white border border-primary rounded-sm text-center font-caption text-caption">
+<span lang="en">Signs Agreement</span>
+<span lang="sv">Signerar avtal</span>
+</div>
+</div>
+</div>
+<!-- Frontstage Row -->
+<div class="grid grid-cols-[200px_1fr] bg-white">
+<div class="p-6 bg-surface-container-low font-label-md text-label-md text-primary border-r border-outline-variant/30 flex items-center">Frontstage</div>
+<div class="p-6 flex justify-around items-center">
+<div class="w-48 p-4 bg-primary-fixed text-primary rounded-sm text-center font-caption text-caption">
+<span lang="en">Progressive Web Form</span>
+<span lang="sv">Progressivt webbformulär</span>
+</div>
+<div class="w-48 p-4 bg-primary-fixed text-primary rounded-sm text-center font-caption text-caption">
+<span lang="en">BankID Modal Overlay</span>
+<span lang="sv">BankID-modal</span>
+</div>
+<div class="w-48 p-4 bg-primary-fixed text-primary rounded-sm text-center font-caption text-caption">
+<span lang="en">Dynamic Comparison Engine</span>
+<span lang="sv">Dynamisk jämförelsemotor</span>
+</div>
+<div class="w-48 p-4 bg-primary-fixed text-primary rounded-sm text-center font-caption text-caption">
+<span lang="en">Confirmation Micro-copy</span>
+<span lang="sv">Bekräftande mikrotext</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experimentation Dashboard / Experimentprogrammet -->
+<section class="mb-section-gap">
+<div class="mb-12">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">
+<span lang="en">The Experimentation Program</span>
+<span lang="sv">Experimentprogrammet</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+<span lang="en">A culture of hypothesis-driven design. We didn't just design; we tested our way to the best solution.</span>
+<span lang="sv">En kultur av hypotesdriven design. Vi designade inte bara; vi testade oss fram till den bästa lösningen.</span>
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-element-gap">
+<!-- Test 1 -->
+<div class="p-6 bg-white border border-outline-variant/30 rounded-sm shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-center mb-6">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full font-label-md text-[10px] uppercase">Experiment #012</span>
+<span class="text-error font-label-md text-[10px] uppercase font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">verified</span>
+<span lang="en">Stat. Significant</span>
+<span lang="sv">Stat. signifikant</span>
+</span>
+</div>
+<h5 class="font-headline-sm text-headline-sm mb-2">
+<span lang="en">Global Navigation</span>
+<span lang="sv">Global navigering</span>
+</h5>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+<span lang="en">Testing Mega-Menu vs. Sticky Sidebar for product discovery.</span>
+<span lang="sv">Test av Mega-meny vs. fast sidomeny för produktutforskning.</span>
+</p>
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<span class="font-caption text-caption">Variant A (Control)</span>
+<span class="font-body-md text-body-md">2.4% CR</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full">
+<div class="bg-outline w-[40%] h-full rounded-full"></div>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-caption text-caption font-bold text-primary">Variant B (Sticky)</span>
+<span class="font-body-md text-body-md font-bold text-primary">3.1% CR (+29%)</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full">
+<div class="bg-primary w-[70%] h-full rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Test 2 -->
+<div class="p-6 bg-white border border-outline-variant/30 rounded-sm shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-center mb-6">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full font-label-md text-[10px] uppercase">Experiment #015</span>
+<span class="text-error font-label-md text-[10px] uppercase font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">verified</span>
+<span lang="en">Stat. Significant</span>
+<span lang="sv">Stat. signifikant</span>
+</span>
+</div>
+<h5 class="font-headline-sm text-headline-sm mb-2">
+<span lang="en">CTA Micro-copy</span>
+<span lang="sv">CTA-mikrotext</span>
+</h5>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+<span lang="en">"Apply Now" vs. "Compare Interest Rates" on loan landing pages.</span>
+<span lang="sv">"Ansök nu" vs. "Jämför räntor" på landningssidor för lån.</span>
+</p>
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<span class="font-caption text-caption">Apply Now</span>
+<span class="font-body-md text-body-md">14.1% Clicks</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full">
+<div class="bg-outline w-[60%] h-full rounded-full"></div>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-caption text-caption font-bold text-primary">Compare Rates</span>
+<span class="font-body-md text-body-md font-bold text-primary">22.8% Clicks (+61%)</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full">
+<div class="bg-primary w-[90%] h-full rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Outcomes / Impact Quantification / Kvantifiering av effekt -->
+<section class="mb-section-gap">
+<div class="bg-primary text-on-primary p-12 rounded-sm relative overflow-hidden">
+<div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="font-headline-md text-headline-md mb-6">
+<span lang="en">Impact Quantification</span>
+<span lang="sv">Kvantifiering av effekt</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container mb-8">
+<span lang="en">Post-launch analysis using GA4 revealed a sustained increase in high-intent user actions across all key segments.</span>
+<span lang="sv">Analys efter lansering via GA4 visade en ihållande ökning av högt avsedda användarhandlingar i alla nyckelsegment.</span>
+</p>
+<div class="space-y-6"><div class="flex items-end gap-4">
+<span class="text-6xl font-bold">60%</span>
+<span class="font-body-md text-body-md mb-2">
+<span lang="en">Revenue Increase Across Key Verticals</span>
+<span lang="sv">Intäktsökning inom nyckelvertikaler</span>
+</span>
+</div>
+<div class="flex items-end gap-4">
+<span class="text-6xl font-bold">11%</span>
+<span class="font-body-md text-body-md mb-2">
+<span lang="en">Increase in Mortgage Form Completion</span>
+<span lang="sv">Ökning av slutförda bolåneformulär</span>
+</span>
+</div>
+<div class="flex items-end gap-4">
+<span class="text-6xl font-bold">2.4m</span>
+<span class="font-body-md text-body-md mb-2">
+<span lang="en">Annualized Lead Increase</span>
+<span lang="sv">Årlig ökning av leads</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Mock GA4 Chart -->
+<div class="bg-white/5 backdrop-blur-md p-8 rounded-sm border border-white/10">
+<div class="flex justify-between items-center mb-8">
+<p class="font-label-md text-label-md uppercase">Conversion Rate Velocity (12 Mo)</p>
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<div class="h-64 flex items-end gap-2">
+<div class="flex-1 bg-white/20 h-[30%] rounded-t-sm"></div>
+<div class="flex-1 bg-white/20 h-[35%] rounded-t-sm"></div>
+<div class="flex-1 bg-white/20 h-[32%] rounded-t-sm"></div>
+<div class="flex-1 bg-white/20 h-[45%] rounded-t-sm"></div>
+<div class="flex-1 bg-white/40 h-[55%] rounded-t-sm"></div>
+<div class="flex-1 bg-white/40 h-[50%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary-fixed h-[70%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary-fixed h-[85%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary-fixed h-[100%] rounded-t-sm"></div>
+</div>
+<div class="flex justify-between mt-4 font-caption text-caption text-on-primary-container">
+<span>Q1</span>
+<span>Q2</span>
+<span>Q3</span>
+<span>Q4 (Post-Launch)</span>
+</div>
+</div>
+</div>
+<!-- Subtle Texture/Background -->
+<div class="absolute right-0 bottom-0 opacity-10 pointer-events-none translate-x-1/4 translate-y-1/4">
+<span class="material-symbols-outlined text-[400px]">insights</span>
+</div>
+</div>
+</section>
+<!-- Final Quote / Footer Reflection -->
+<section class="mb-section-gap text-center max-w-3xl mx-auto">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">format_quote</span>
+<p class="font-headline-md text-headline-md text-primary italic mb-8">
+<span lang="en">"Sameer didn't just redesign our UI; he re-architected how we think about the service experience. The shift from a transaction-heavy portal to a trust-led advisor has been pivotal for our growth."</span>
+<span lang="sv">"Sameer designade inte bara om vårt UI; han omstrukturerade hur vi tänker kring tjänsteupplevelsen. Skiftet från en transaktionstung portal till en förtroendeledd rådgivare har varit avgörande för vår tillväxt."</span>
+</p>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase">
+<span lang="en">— UXer, Compricer</span>
+<span lang="sv">— UXer, Compricer</span>
+</p>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-start w-full px-gutter max-w-container-max mx-auto py-section-gap gap-element-gap">
+<div class="space-y-4">
+<p class="font-headline-sm text-headline-sm text-primary">Sameer Mishra</p>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+<span lang="en">Strategy-led Design Specialist based in Stockholm, Sweden. Designing systems that drive business value and human connection.</span>
+<span lang="sv">Strategidriven designspecialist baserad i Stockholm. Jag designar system som skapar affärsvärde och mänsklig kontakt.</span>
+</p>
+</div>
+<div class="grid grid-cols-2 gap-16">
+<div class="space-y-4">
+<p class="font-label-md text-label-md text-primary uppercase">
+<span lang="en">Navigation</span>
+<span lang="sv">Navigering</span>
+</p>
+<ul class="space-y-2 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="../work.html">Work</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="../about.html">About</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="../process.html">Process</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<p class="font-label-md text-label-md text-primary uppercase">
+<span lang="en">Connect</span>
+<span lang="sv">Kontakt</span>
+</p>
+<ul class="space-y-2 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="https://www.linkedin.com/in/sameer-mishra-8378b431/" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="../about.html">Contact</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="w-full px-gutter max-w-container-max mx-auto pb-12 border-t border-outline-variant/10 pt-8">
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Sameer Mishra. Stockholm, Sweden.</p>
+</div>
+</footer>
+<script>
+    // Simple language toggle behavior
+    const updateActiveButton = () => {
+        const isSv = document.body.classList.contains('lang-sv');
+        document.getElementById('btn-en').style.fontWeight = isSv ? '400' : '700';
+        document.getElementById('btn-en').style.color = isSv ? 'inherit' : '#182442';
+        document.getElementById('btn-sv').style.fontWeight = isSv ? '700' : '400';
+        document.getElementById('btn-sv').style.color = isSv ? '#182442' : 'inherit';
+    };
+
+    document.getElementById('btn-en').addEventListener('click', () => {
+        document.body.classList.remove('lang-sv');
+        updateActiveButton();
+    });
+
+    document.getElementById('btn-sv').addEventListener('click', () => {
+        document.body.classList.add('lang-sv');
+        updateActiveButton();
+    });
+
+    updateActiveButton();
+
+    // Simple micro-interaction for experiment cards
+    document.querySelectorAll('.shadow-sm').forEach(card => {
+        card.addEventListener('mouseenter', () => {
+            card.style.transform = 'translateY(-4px)';
+        });
+        card.addEventListener('mouseleave', () => {
+            card.style.transform = 'translateY(0)';
+        });
+    });
+</script>
+<script src="../assets/js/site.js"></script>
+</body></html>

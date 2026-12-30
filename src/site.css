@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.site-menu-toggle { display: none; }
+.site-menu { display: none; }
+
+@media (max-width: 767px) {
+  /* 12 columns with 32px gaps are wider than a phone */
+  .grid-cols-12, .editorial-grid { column-gap: 8px !important; }
+  main { overflow-x: clip; }
+  h1.text-display-lg, h1.text-headline-lg { font-size: 40px; }
+  h1, h2, h3 { hyphens: auto; overflow-wrap: anywhere; }
+  .grid > *, .editorial-grid > * { min-width: 0; }
+  body > header a:first-child, body > nav a:first-child { white-space: nowrap; }
+  body > header .text-headline-md, body > nav .text-headline-md { font-size: 24px; }
+  .site-menu-toggle { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: 8px; color: theme('colors.primary'); }
+  .site-menu:not([hidden]) { display: flex; flex-direction: column; padding: 8px 20px 20px; background: theme('colors.surface'); border-bottom: 1px solid theme('colors.outline-variant'); }
+  .site-menu a { padding: 12px 0; font-family: 'Hanken Grotesk', sans-serif; font-size: 18px; color: theme('colors.primary'); }
+  .site-menu a + a { border-top: 1px solid theme('colors.surface-container-high'); }
+  .site-menu-lang { display: flex; gap: 12px; padding-top: 12px; }
+  .site-menu-lang button { min-width: 44px; min-height: 44px; border: 1px solid theme('colors.outline-variant'); border-radius: 4px; color: theme('colors.primary'); font-weight: 600; }
+}
+
+/* Case study cards: the link covers the whole card */
+.project-card, .case-card { position: relative; }
+.card-link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.card-link:focus-visible { outline: none; }
+.project-card:has(.card-link:focus-visible), .case-card:has(.card-link:focus-visible) { outline: 2px solid theme('colors.primary'); outline-offset: 3px; }
+.case-card .card-link .material-symbols-outlined { transition: transform 0.3s ease; }
+.case-card:hover .card-link .material-symbols-outlined, .case-card.is-active .card-link .material-symbols-outlined { transform: translateX(4px); }
+
+@media (hover: none) {
+  article.case-card { transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease, border-color 0.3s ease; }
+  article.project-card.is-visible { transition: opacity 0.65s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease, background-color 0.3s ease; }
+  article.project-card.is-visible.is-active, article.case-card.is-active { transform: translateY(-6px) scale(1.02); box-shadow: 0 18px 36px rgba(24, 36, 66, 0.16); border-color: theme('colors.primary'); }
+  article.project-card.is-active::after { transform: translateX(120%); }
+  article.is-active img { transform: scale(1.05); }
+  article.project-card.is-visible:has(.card-link:active), article.case-card:has(.card-link:active) { transform: scale(0.98); }
+}
+
+@media (max-width: 374px) {
+  body > header .text-headline-md, body > nav .text-headline-md { font-size: 20px; }
+}
+
+/* "Show email" / "Show phone" buttons */
+.reveal-contact { display: flex; width: fit-content; align-items: center; gap: 10px; min-height: 32px; text-align: left; cursor: pointer; overflow-wrap: anywhere; }
+button.reveal-contact [data-reveal-text] { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }

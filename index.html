@@ -1,0 +1,1168 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Sameer Mishra — Senior Product, Service &amp; UX Designer</title>
+<meta content="Portfolio of Sameer Mishra, Senior Product, Service &amp; UX Designer in Uppsala / Stockholm. HealthTech, FinTech, automotive and defense case studies." name="description">
+<link href="https://samdimmortal.github.io/Portfolio/" rel="canonical">
+<meta content="Sameer Mishra — Senior Product, Service &amp; UX Designer" property="og:title">
+<meta content="Portfolio of Sameer Mishra, Senior Product, Service &amp; UX Designer in Uppsala / Stockholm. HealthTech, FinTech, automotive and defense case studies." property="og:description">
+<meta content="website" property="og:type">
+<meta content="https://samdimmortal.github.io/Portfolio/" property="og:url">
+<meta content="https://samdimmortal.github.io/Portfolio/assets/img/social-preview.png" property="og:image">
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..700;1,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="assets/css/site.css" rel="stylesheet">
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+    }
+    .perspective-1000 {
+      perspective: 1000px;
+    }
+    .flip-card-inner {
+      transition: transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
+      transform-style: preserve-3d;
+    }
+    .flip-card:hover .flip-card-inner,
+    .flip-card.is-flipped .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-card {
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .flip-card:hover {
+      transform: translateY(-4px);
+    }
+    .flip-card-front, .flip-card-back {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .flip-card-back {
+      transform: rotateY(180deg);
+    }
+
+    /* 1. Hero Spotlight & Staggered Entrance */
+    .hero-spotlight {
+      position: relative;
+      --mouse-x: 50%;
+      --mouse-y: 35%;
+    }
+    .hero-spotlight::before {
+      content: "";
+      position: absolute;
+      inset: -40px -24px;
+      background: radial-gradient(640px circle at var(--mouse-x) var(--mouse-y), rgba(24, 36, 66, 0.065), rgba(80, 95, 118, 0.025) 40%, transparent 72%);
+      pointer-events: none;
+      z-index: 0;
+      transition: opacity 0.3s ease;
+    }
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .hero-stagger-1 {
+      animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
+    }
+    .hero-stagger-2 {
+      animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
+    }
+    .hero-stagger-3 {
+      animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both;
+    }
+    .hero-stagger-4 {
+      animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.38s both;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+      50% {
+        transform: translateY(-8px) rotate(1.2deg);
+      }
+    }
+    @keyframes floatSlowReverse {
+      0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+      50% {
+        transform: translateY(7px) rotate(-1.2deg);
+      }
+    }
+    .float-badge-1 {
+      animation: floatSlow 5.5s ease-in-out infinite;
+    }
+    .float-badge-2 {
+      animation: floatSlowReverse 6.5s ease-in-out infinite;
+    }
+
+    /* 2. 3D Perspective Card Tilt & Shimmer */
+    .project-card {
+      position: relative;
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease, box-shadow 0.3s ease;
+      overflow: hidden;
+    }
+    .project-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(115deg, transparent 20%, rgba(255, 255, 255, 0.35) 45%, transparent 70%);
+      transform: translateX(-120%);
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+    .project-card:hover::after {
+      transform: translateX(120%);
+    }
+
+    /* 3. Infinite Skills & Clients Marquee */
+    .marquee-wrapper {
+      overflow: hidden;
+      mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+      -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 34s linear infinite;
+    }
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    @keyframes marqueeScroll {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    /* 4. Scroll-Triggered Reveals */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* 5. Springy Micro-interactions & Confetti */
+    .spring-btn {
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+    .spring-btn:hover {
+      transform: translateY(-2px) scale(1.02);
+    }
+    .spring-btn:active {
+      transform: scale(0.96);
+    }
+    .confetti-piece {
+      position: fixed;
+      width: 8px;
+      height: 8px;
+      border-radius: 2px;
+      pointer-events: none;
+      z-index: 9999;
+      animation: confettiFall 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes confettiFall {
+      0% {
+        opacity: 1;
+        transform: translate(0, 0) rotate(0deg) scale(1);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(var(--tx), var(--ty)) rotate(var(--rot)) scale(0.4);
+      }
+    }
+
+    /* 6. Discgolf Wobble & Bonk Badge */
+    @keyframes discWobble {
+      0%, 100% { transform: rotate(0deg); }
+      20% { transform: rotate(-3deg) translateX(-4px); }
+      40% { transform: rotate(3deg) translateX(4px); }
+      60% { transform: rotate(-2deg) translateX(-2px); }
+      80% { transform: rotate(1.5deg) translateX(2px); }
+    }
+    .animate-wobble {
+      animation: discWobble 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+    }
+    @keyframes bonkFloat {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, 8px) scale(0.8);
+      }
+      20% {
+        opacity: 1;
+        transform: translate(-50%, -6px) scale(1.08);
+      }
+      80% {
+        opacity: 1;
+        transform: translate(-50%, -26px) scale(1);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(-50%, -40px) scale(0.92);
+      }
+    }
+    .bonk-badge {
+      position: fixed;
+      z-index: 9999;
+      pointer-events: none;
+      animation: bonkFloat 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Accessibility: Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .marquee-track {
+        animation: none !important;
+      }
+      .reveal-on-scroll {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+<noscript><style>.reveal-on-scroll { opacity: 1; transform: none; }</style></noscript>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation Bar -->
+<header class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md docked full-width top-0 sticky z-40">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto py-6">
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed tracking-tight hover:opacity-70 transition-opacity duration-300" href="index.html">
+        Sameer Mishra
+      </a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed border-b-2 border-primary pb-1 cursor-pointer transition-all active:scale-95" href="work.html">Work</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary cursor-pointer transition-all active:scale-95" href="process.html">Process</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary cursor-pointer transition-all active:scale-95" href="leadership.html">Leadership</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary cursor-pointer transition-all active:scale-95" href="about.html">About</a>
+</div>
+<div class="flex items-center gap-4">
+<div aria-label="Language switcher" class="inline-flex items-center border border-outline-variant rounded-full p-0.5 bg-surface-container-low" role="group">
+<button class="px-3 py-1 rounded-full font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer" id="lang-en" onclick="setLanguage('en')">EN</button>
+<button class="px-3 py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all cursor-pointer" id="lang-sv" onclick="setLanguage('sv')">SV</button>
+</div>
+<a class="hidden sm:inline-flex items-center gap-2 bg-primary text-on-primary px-5 py-2.5 rounded-lg font-label-md text-label-md spring-btn" href="about.html">
+<span data-i18n="nav_cta">Get in touch</span>
+</a>
+</div>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-gutter" id="top">
+<!-- Hero Section -->
+<section class="hero-spotlight pt-12 pb-16 md:pt-20 md:pb-section-gap grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center" id="hero-section">
+<div class="lg:col-span-7 space-y-element-gap relative z-10">
+<div class="flex flex-wrap items-center gap-3 hero-stagger-1">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider" data-i18n="hero_location">Uppsala / Stockholm, Sweden</span>
+<span class="text-outline-variant">•</span>
+<button class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md hover:bg-primary-fixed-dim spring-btn cursor-pointer border border-outline-variant/40" id="curious-pill" onclick="cycleFact()">
+<span class="material-symbols-outlined text-base" data-icon="auto_awesome">auto_awesome</span>
+<span>Curious Generalist:</span>
+<span class="font-bold" id="curious-fact">10+ Years in IT &amp; UX</span>
+</button>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-display-lg md:text-display-lg text-primary leading-tight hero-stagger-2" data-i18n="hero_title">
+          Sameer Mishra — Senior Product, Service &amp; UX Designer
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl hero-stagger-3" data-i18n="hero_subtitle">Adaptable. Innovative. Kind. — Uppsala University (MS in HCI) alumnus architecting evidence-based digital ecosystems across HealthTech, FinTech, Automotive, and Defense. Bridging strategic systems thinking with human-centric craft.</p>
+<div class="flex flex-wrap items-center gap-4 pt-2 hero-stagger-4">
+<a class="inline-flex items-center gap-2 bg-primary text-on-primary px-6 py-3.5 rounded-lg font-label-md text-label-md spring-btn" href="#work">
+<span data-i18n="hero_cta_primary">Explore Case Studies</span>
+<span class="material-symbols-outlined text-lg" data-icon="arrow_downward">arrow_downward</span>
+</a>
+<a class="inline-flex items-center gap-2 border border-outline text-primary px-6 py-3.5 rounded-lg font-label-md text-label-md hover:bg-surface-container-low spring-btn" href="#process">
+<span data-i18n="hero_cta_secondary">Design Process</span>
+</a>
+<button class="inline-flex items-center gap-2 px-4 py-3.5 rounded-lg bg-surface-container-low border border-outline-variant text-primary font-label-md text-label-md hover:bg-primary-fixed spring-btn cursor-pointer" id="say-hi-btn" onclick="triggerConfetti(event)" type="button">
+<span aria-hidden="true">👋</span>
+<span id="say-hi-label">Say Hi</span>
+</button>
+</div>
+</div>
+<div class="lg:col-span-5 relative z-10 hero-stagger-3">
+<!-- Floating Ambient Badges -->
+<div class="hidden sm:flex items-center gap-2 px-3.5 py-2 rounded-full bg-surface-container-lowest/95 backdrop-blur border border-outline-variant shadow-sm absolute -top-4 -left-4 z-20 float-badge-1">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-md text-caption text-primary">MS in HCI • Uppsala</span>
+</div>
+<div class="hidden sm:flex items-center gap-2 px-3.5 py-2 rounded-full bg-primary text-on-primary shadow-sm absolute -bottom-3 -right-3 z-20 float-badge-2">
+<span class="material-symbols-outlined text-sm" data-icon="verified">verified</span>
+<span class="font-label-md text-caption">Open to Leadership</span>
+</div>
+<div class="relative bg-surface-container-low border border-outline-variant rounded-xl p-4 md:p-6">
+<div class="aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-container">
+<img alt="Sameer Mishra portrait" class="w-full h-full object-cover object-top" src="assets/img/sameer-mishra.webp">
+</div>
+<div class="mt-4 flex items-center justify-between text-caption font-caption text-on-surface-variant">
+<span>IBM Design Thinking Practitioner</span>
+<span>WCAG 2.2 AA Advocate</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Infinite Skills & Clients Marquee -->
+<section aria-label="Skills and clients" class="py-8 border-t border-outline-variant/40">
+<div class="marquee-wrapper py-2">
+<div class="marquee-track flex items-center gap-6">
+<span class="px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant/70 font-label-md text-label-md text-primary whitespace-nowrap">Compricer AB</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant/70 font-label-md text-label-md text-primary whitespace-nowrap">SAAB AB</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant/70 font-label-md text-label-md text-primary whitespace-nowrap">Globalen Fair Trade</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant/70 font-label-md text-label-md text-primary whitespace-nowrap">SigmaT</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-primary-fixed/60 border border-outline-variant/70 font-label-md text-label-md text-on-primary-fixed whitespace-nowrap">Figma &amp; Design Systems</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-primary-fixed/60 border border-outline-variant/70 font-label-md text-label-md text-on-primary-fixed whitespace-nowrap">WCAG 2.2 AA</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-primary-fixed/60 border border-outline-variant/70 font-label-md text-label-md text-on-primary-fixed whitespace-nowrap">A/B Testing &amp; GA4</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-primary-fixed/60 border border-outline-variant/70 font-label-md text-label-md text-on-primary-fixed whitespace-nowrap">IBM Design Thinking</span>
+<span class="text-outline-variant">•</span>
+<!-- Duplicate set for seamless loop -->
+<span class="px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant/70 font-label-md text-label-md text-primary whitespace-nowrap">Compricer AB</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant/70 font-label-md text-label-md text-primary whitespace-nowrap">SAAB AB</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant/70 font-label-md text-label-md text-primary whitespace-nowrap">Globalen Fair Trade</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant/70 font-label-md text-label-md text-primary whitespace-nowrap">SigmaT</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-primary-fixed/60 border border-outline-variant/70 font-label-md text-label-md text-on-primary-fixed whitespace-nowrap">Figma &amp; Design Systems</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-primary-fixed/60 border border-outline-variant/70 font-label-md text-label-md text-on-primary-fixed whitespace-nowrap">WCAG 2.2 AA</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-primary-fixed/60 border border-outline-variant/70 font-label-md text-label-md text-on-primary-fixed whitespace-nowrap">A/B Testing &amp; GA4</span>
+<span class="text-outline-variant">•</span>
+<span class="px-4 py-2 rounded-full bg-primary-fixed/60 border border-outline-variant/70 font-label-md text-label-md text-on-primary-fixed whitespace-nowrap">IBM Design Thinking</span>
+<span class="text-outline-variant">•</span>
+</div>
+</div>
+</section>
+<!-- Complete Case Studies Hub -->
+<section class="py-16 md:py-section-gap border-t border-outline-variant/40 reveal-on-scroll" id="work">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div class="space-y-3">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider" data-i18n="work_eyebrow">Selected Work (2018 — 2024)</span>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-primary" data-i18n="work_title">Complete Case Studies Hub</h2>
+</div>
+<!-- Category Filter Tabs -->
+<div aria-label="Case study categories" class="flex flex-wrap gap-2" role="tablist">
+<button class="filter-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer" data-filter="all" onclick="filterProjects('all')">All</button>
+<button class="filter-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/60 transition-all cursor-pointer" data-filter="healthtech" onclick="filterProjects('healthtech')">HealthTech &amp; IoT</button>
+<button class="filter-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/60 transition-all cursor-pointer" data-filter="fintech" onclick="filterProjects('fintech')">FinTech &amp; Commerce</button>
+<button class="filter-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/60 transition-all cursor-pointer" data-filter="media" onclick="filterProjects('media')">Media &amp; Defense</button>
+</div>
+</div>
+<!-- 10-Project Editorial Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter" id="projects-grid">
+<!-- Project 1 -->
+<article class="project-card reveal-on-scroll group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:bg-surface-container-low" data-category="healthtech">
+<div>
+<div class="aspect-[16/10] w-full overflow-hidden rounded-lg bg-surface-container mb-5">
+<img loading="lazy" alt="Clinical Sanctuary dashboard" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="assets/img/clinical-sanctuary-dashboard.webp">
+</div>
+<span class="font-label-md text-label-md text-secondary">HealthTech / Biometric Telemetry</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-2 mb-3"><a class="card-link" href="case-studies/clinical-sanctuary.html">Clinical Sanctuary &amp; Body Vital Sensor</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              Continuous patient telemetry translating raw biometric streams into actionable clinical triage without alert fatigue.
+            </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">98.2% Bio-Sync Score</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">30-Day Correlation</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">Anonymized HR Triage</span>
+</div>
+</div>
+</article>
+<!-- Project 2 -->
+<article class="project-card reveal-on-scroll group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:bg-surface-container-low" data-category="media">
+<div>
+<div class="aspect-[16/10] w-full overflow-hidden rounded-lg bg-surface-container mb-5">
+<img loading="lazy" alt="Car Mode audio interface" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="assets/img/audio-car-mode.webp">
+</div>
+<span class="font-label-md text-label-md text-secondary">Automotive &amp; Media UX</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-2 mb-3"><a class="card-link" href="case-studies/unified-audio-car-mode.html">Unified Audio &amp; Car Mode Ecosystem</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              Zero-look automotive ergonomics uniting Music, Audiobooks, Car Mode, and Library under a single 1-tap voice-first architecture.
+            </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">4 Unified Modes</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">Zero-Look Ergonomics</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">1-Tap Voice Command</span>
+</div>
+</div>
+</article>
+<!-- Project 3 -->
+<article class="project-card reveal-on-scroll group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:bg-surface-container-low" data-category="healthtech">
+<div>
+<div class="aspect-[16/10] w-full overflow-hidden rounded-lg bg-surface-container mb-5">
+<img loading="lazy" alt="Slope Stability Monitor dashboard" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="assets/img/slope-dashboard.webp">
+</div>
+<span class="font-label-md text-label-md text-secondary">IoT &amp; Predictive Analytics</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-2 mb-3"><a class="card-link" href="case-studies/slope-stability-monitor.html">Slope Stability Monitor</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              Geotechnical early-warning system visualizing 6-sensor mesh telemetry and 24-hour ML displacement forecasts.
+            </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">6-Sensor Mesh</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">24h ML Forecast</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">45-Day Battery</span>
+</div>
+</div>
+</article>
+<!-- Project 4 -->
+<article class="project-card reveal-on-scroll group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:bg-surface-container-low" data-category="fintech">
+<div>
+<div class="aspect-[16/10] w-full overflow-hidden rounded-lg bg-surface-container mb-5">
+<img loading="lazy" alt="Compricer home page on desktop and mobile" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="assets/img/compricer-card.webp">
+</div>
+<span class="font-label-md text-label-md text-secondary">FinTech &amp; Product Strategy</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-2 mb-3"><a class="card-link" href="case-studies/compricer.html">Compricer AB / Schibsted Group</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              Redesigned Sweden's leading car insurance comparison funnel into a 3-step, WCAG 2.2 AA compliant conversion engine.
+            </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">+60% Revenue</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">3-Step Flow</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">WCAG 2.2 AA &amp; GA4</span>
+</div>
+</div>
+</article>
+<!-- Project 5 -->
+<article class="project-card reveal-on-scroll group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:bg-surface-container-low" data-category="fintech">
+<div>
+<div class="aspect-[16/10] w-full overflow-hidden rounded-lg bg-surface-container mb-5">
+<img loading="lazy" alt="Globalen Fair Trade web shop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="assets/img/globalen-card.webp">
+</div>
+<span class="font-label-md text-label-md text-secondary">E-Commerce &amp; Service Design</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-2 mb-3"><a class="card-link" href="case-studies/globalen.html">Globalen Fair Trade</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              End-to-end service blueprint and Klarna checkout optimization for Uppsala's premier fair-trade cooperative.
+            </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">+45% Efficiency</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">75 SUS Score</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">Klarna Checkout</span>
+</div>
+</div>
+</article>
+<!-- Project 6 -->
+<article class="project-card reveal-on-scroll group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:bg-surface-container-low" data-category="media">
+<div>
+<div class="aspect-[16/10] w-full overflow-hidden rounded-lg bg-surface-container mb-5">
+<img loading="lazy" alt="SAAB mission trainer interface work" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="assets/img/saab-card.webp">
+</div>
+<span class="font-label-md text-label-md text-secondary">Defense &amp; HCI Research</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-2 mb-3"><a class="card-link" href="case-studies/saab-applied-research.html">Applied Research &amp; SAAB AB</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              Human-Computer Interaction research for mission trainer simulators, prioritizing muscle-memory controls under cognitive load.
+            </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">Mission Simulator</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">Muscle-Memory UI</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">28+ Interviews</span>
+</div>
+</div>
+</article>
+<!-- Project 7: CLYX Hospitality OS -->
+<article class="project-card reveal-on-scroll group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:bg-surface-container-low" data-category="fintech">
+<div>
+<div class="aspect-[16/10] w-full overflow-hidden rounded-lg bg-surface-container mb-5">
+<img loading="lazy" alt="CLYX Hospitality OS" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="assets/img/clyx-overview.webp">
+</div>
+<span class="font-label-md text-label-md text-secondary">Hospitality &amp; POS • 2024 — 2025</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-2 mb-3"><a class="card-link" href="case-studies/clyx-hospitality-os.html">CLYX Hospitality OS</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              Unifying bar floor operations, Swedish 12%/25% MOMS VAT splits, Kollektivavtal OB payroll, and live guest play into 92 connected screens across 4 access tiers and 1 shared terminal.
+            </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">92 Connected Screens</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">4 Access Tiers</span>
+</div>
+</div>
+</article>
+<!-- Project 8: Tilia Trädgårdsplanering -->
+<article class="project-card reveal-on-scroll group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:bg-surface-container-low" data-category="media">
+<div>
+<div class="aspect-[16/10] w-full overflow-hidden rounded-lg bg-surface-container mb-5">
+<img loading="lazy" alt="Tilia Trädgårdsplanering" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="assets/img/tilia-overview.webp">
+</div>
+<span class="font-label-md text-label-md text-secondary">Service &amp; Editorial Design • 2024</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-2 mb-3"><a class="card-link" href="case-studies/tilia-tradgardsplanering.html">Tilia Trädgårdsplanering</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              Translating 25+ years of Nordic landscape architecture and family heritage in Uppsala into a serene, high-converting 3-tier consultation experience.
+            </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">Bilingual SV/EN</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">3 Service Tiers</span>
+</div>
+</div>
+</article>
+<!-- Project 9: Norbyvägen 13B, Uppsala -->
+<article class="project-card reveal-on-scroll group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:bg-surface-container-low" data-category="fintech">
+<div>
+<div class="aspect-[16/10] w-full overflow-hidden rounded-lg bg-surface-container mb-5">
+<img loading="lazy" alt="Norbyvägen 13B, Uppsala" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="assets/img/norbyvagen-overview.webp">
+</div>
+<span class="font-label-md text-label-md text-secondary">Service &amp; Product Design • 2024</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-2 mb-3"><a class="card-link" href="case-studies/norbyvagen-13b.html">Norbyvägen 13B, Uppsala</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              Transparent, self-service residential rental &amp; co-living showcase for 7 individual rooms and shared facilities in Uppsala, eliminating viewing friction.
+            </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">7 Rooms</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">100% Self-Service</span>
+</div>
+</div>
+</article>
+<!-- Project 10: Inclusive by Design -->
+<article class="project-card reveal-on-scroll group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between hover:bg-surface-container-low" data-category="media">
+<div>
+<div class="aspect-[16/10] w-full overflow-hidden rounded-lg bg-surface-container mb-5">
+<img loading="lazy" alt="Inclusive by Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="assets/img/inclusive-overview.webp">
+</div>
+<span class="font-label-md text-label-md text-secondary">Accessibility &amp; Systems • 2024</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-2 mb-3"><a class="card-link" href="case-studies/inclusive-by-design.html">Inclusive by Design</a></h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+              A living WCAG 2.2 AA accessibility laboratory demonstrating how semantic HTML5 landmarks, keyboard ergonomics, and native primitives sustain an interface even under Visual Blackout mode.
+            </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">WCAG 2.2 AA</span>
+<span class="px-2.5 py-1 bg-surface-container rounded text-caption font-caption text-on-surface-variant">Visual Blackout Mode</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Interactive Process & Leadership Strip -->
+<section class="py-16 md:py-section-gap border-t border-outline-variant/40 reveal-on-scroll" id="process">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start" id="leadership">
+<div class="lg:col-span-5 space-y-4">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider" data-i18n="process_eyebrow">Methodology &amp; Leadership</span>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-primary" data-i18n="process_title">
+            Evidence-Based Design Governance
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Every engagement follows a rigorous, repeatable loop grounded in IBM Design Thinking, quantitative telemetry, and inclusive accessibility standards.
+          </p>
+<!-- 3-Phase Toggle -->
+<div class="flex flex-wrap gap-2 pt-4">
+<button class="phase-btn spring-btn px-5 py-2.5 rounded-lg font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer" data-phase="discover" onclick="setProcessPhase('discover')">
+              1. Discover
+            </button>
+<button class="phase-btn spring-btn px-5 py-2.5 rounded-lg font-label-md text-label-md bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-primary transition-all cursor-pointer" data-phase="design" onclick="setProcessPhase('design')">
+              2. Design
+            </button>
+<button class="phase-btn spring-btn px-5 py-2.5 rounded-lg font-label-md text-label-md bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-primary transition-all cursor-pointer" data-phase="validate" onclick="setProcessPhase('validate')">
+              3. Validate
+            </button>
+</div>
+</div>
+<div class="lg:col-span-7">
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-8 md:p-10 transition-all" id="process-panel">
+<div class="flex items-center justify-between mb-6">
+<span class="px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md" id="phase-badge">Phase 01 — Discovery</span>
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="hub">hub</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3" id="phase-heading">IBM Design Thinking &amp; Field Ethnography</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6" id="phase-desc">
+              Aligning cross-functional engineering, product, and clinical/business stakeholders through structured Hills, Empathy Maps, and 28+ contextual user interviews.
+            </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-outline-variant/50" id="phase-tags">
+<div>
+<div class="font-label-md text-label-md text-primary">Framework</div>
+<div class="font-body-md text-body-md text-on-surface-variant">IBM Design Thinking</div>
+</div>
+<div>
+<div class="font-label-md text-label-md text-primary">Artifact</div>
+<div class="font-body-md text-body-md text-on-surface-variant">Service Blueprints</div>
+</div>
+<div>
+<div class="font-label-md text-label-md text-primary">Leadership</div>
+<div class="font-body-md text-body-md text-on-surface-variant">Stakeholder Alignment</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section><section class="py-16 md:py-section-gap border-t border-outline-variant/40 reveal-on-scroll" id="skills"><div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12"><div class="space-y-3"><span class="font-label-md text-label-md text-secondary uppercase tracking-wider" data-i18n="skills_eyebrow">Capabilities &amp; Credentials</span><h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-primary" data-i18n="skills_title">Skills, Tools &amp; Assessments</h2></div><div aria-label="Skill categories" class="flex flex-wrap gap-2" role="tablist"><button class="skill-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer" data-i18n="skills_tab_all" data-skill-filter="all" onclick="filterSkills('all')">All</button><button class="skill-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/60 transition-all cursor-pointer" data-i18n="skills_tab_methods" data-skill-filter="methods" onclick="filterSkills('methods')">Methods &amp; Capabilities</button><button class="skill-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/60 transition-all cursor-pointer" data-skill-filter="healthcare" onclick="filterSkills('healthcare')">Healthcare &amp; Clinical</button><button class="skill-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/60 transition-all cursor-pointer" data-i18n="skills_tab_tools" data-skill-filter="tools" onclick="filterSkills('tools')">Tools &amp; Tech</button><button class="skill-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/60 transition-all cursor-pointer" data-i18n="skills_tab_coding" data-skill-filter="coding" onclick="filterSkills('coding')">Coding &amp; Languages</button></div></div><div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter mb-12" id="skills-grid"><div class="skill-group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 space-y-4" data-skill-category="methods"><div class="flex items-center justify-between"><h3 class="font-headline-sm text-headline-sm text-primary">Product Management</h3><span class="material-symbols-outlined text-primary" data-icon="strategy">strategy</span></div><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-full bg-primary-fixed/60 border border-outline-variant/60 font-label-md text-caption text-on-primary-fixed">Product Strategy</span><span class="px-3 py-1.5 rounded-full bg-primary-fixed/60 border border-outline-variant/60 font-label-md text-caption text-on-primary-fixed">Healthcare Product Strategy</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Roadmapping</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Stakeholder Management</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Clinical Stakeholder Interviews</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Market Analysis</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Agile Methodologies</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Cross-Functional Team Leadership</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Risk Management</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Product Lifecycle Management</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Digital Health Platforms</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Medical SaaS Platforms</span></div></div><div class="skill-group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 space-y-4" data-skill-category="methods"><div class="flex items-center justify-between"><h3 class="font-headline-sm text-headline-sm text-primary">UX/UI Design</h3><span class="material-symbols-outlined text-primary" data-icon="psychology">psychology</span></div><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">User Research</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">User Interviews</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Personas</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Storyboarding</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Journey Mapping</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Patient Journey Mapping</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Usability Testing</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Usability Testing for Medical Systems</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Rapid Prototyping</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Design Strategy</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Information Architecture</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Visual Design</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">A/B Testing</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Web Audit</span><span class="px-3 py-1.5 rounded-full bg-primary-fixed/60 border border-outline-variant/60 font-label-md text-caption text-on-primary-fixed">WCAG 2.2 AA</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Health Data Visualization</span></div></div><div class="skill-group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 space-y-4" data-skill-category="healthcare"><div class="flex items-center justify-between"><h3 class="font-headline-sm text-headline-sm text-primary">Healthcare &amp; Clinical Design</h3><span class="material-symbols-outlined text-primary" data-icon="medical_services">medical_services</span></div><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-full bg-primary-fixed/60 border border-outline-variant/60 font-label-md text-caption text-on-primary-fixed">Clinical Workflow Analysis</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Workflow Optimization in Clinical Environments</span><span class="px-3 py-1.5 rounded-full bg-primary-fixed/60 border border-outline-variant/60 font-label-md text-caption text-on-primary-fixed">Medical Device UX</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Embedded Interface Design (Medical Devices)</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Healthcare Service Design</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Remote Patient Monitoring UX</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Human Factors in Healthcare</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Healthcare Compliance Awareness (HIPAA / GDPR)</span></div></div><div class="skill-group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 space-y-4" data-skill-category="tools"><div class="flex items-center justify-between"><h3 class="font-headline-sm text-headline-sm text-primary" data-i18n="skills_cat_tools">Tools &amp; Tech</h3><span class="material-symbols-outlined text-primary" data-icon="design_services">design_services</span></div><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-full bg-primary-fixed/60 border border-outline-variant/60 font-label-md text-caption text-on-primary-fixed">Figma</span><span class="px-3 py-1.5 rounded-full bg-primary-fixed/60 border border-outline-variant/60 font-label-md text-caption text-on-primary-fixed">Figma Make</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Unity 3D</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Jira</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Zeplin</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Miro</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Matomo</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Google Analytics</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Aseprite</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">PowerBI</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">QlikView</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Sketch</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Slack</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">SolidWorks</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Tableau</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Semrush</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Ahrefs</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Adobe Experience Manager</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">HubSpot</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">LabVIEW</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Bannerflow</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Optimizely</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Braze</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">n8n</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Cursor AI</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Clarity</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Hotjar</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Framer</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">WordPress</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">ChatGPT</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Lovable</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">DaVinci Resolve</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Git</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">DJI Drone</span></div></div><div class="skill-group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 space-y-4" data-skill-category="coding"><div class="flex items-center justify-between"><h3 class="font-headline-sm text-headline-sm text-primary" data-i18n="skills_cat_coding">Coding &amp; Languages</h3><span class="material-symbols-outlined text-primary" data-icon="code">code</span></div><div class="space-y-4"><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">HTML</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">CSS</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">JS</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">C</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">C++</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Java</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">SQL</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">NoSQL</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Git</span></div><div class="pt-3 border-t border-outline-variant/50"><div class="font-label-md text-caption text-secondary uppercase tracking-wider mb-2" data-i18n="skills_spoken_label">Spoken Languages</div><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-full bg-primary-fixed/60 border border-outline-variant/60 font-label-md text-caption text-on-primary-fixed">English (Native)</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Hindi (Native)</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Marathi (Native)</span><span class="px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant/60 font-label-md text-caption text-on-surface-variant">Swedish (Intermediate)</span></div></div></div></div></div><div class="space-y-6"><div class="flex items-center justify-between"><h3 class="font-headline-sm text-headline-sm text-primary" data-i18n="assessments_title">Alva Labs AB (Sweden) &amp; IBM Certifications</h3></div><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter"><div class="bg-surface-container-low border border-outline-variant rounded-xl p-6 flex flex-col justify-between space-y-4"><div class="flex items-center justify-between"><span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-caption">Alva Labs AB</span><span class="material-symbols-outlined text-primary" data-icon="analytics">analytics</span></div><div><h4 class="font-headline-sm text-headline-sm text-primary mb-2" data-i18n="alva_logic_title">Alva Labs — Logic Assessment</h4><p class="font-body-md text-body-md text-on-surface-variant" data-i18n="alva_logic_desc">Analytical &amp; problem-solving evaluation (Alva Labs AB, Sweden).</p></div></div><div class="bg-surface-container-low border border-outline-variant rounded-xl p-6 flex flex-col justify-between space-y-4"><div class="flex items-center justify-between"><span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-caption">Alva Labs AB</span><span class="material-symbols-outlined text-primary" data-icon="person_check">person_check</span></div><div><h4 class="font-headline-sm text-headline-sm text-primary mb-2" data-i18n="alva_personality_title">Alva Labs — Personality Profile</h4><p class="font-body-md text-body-md text-on-surface-variant" data-i18n="alva_personality_desc">Behavioral &amp; work-style assessment (Alva Labs AB, Sweden).</p></div></div><div class="bg-surface-container-low border border-outline-variant rounded-xl p-6 flex flex-col justify-between space-y-4"><div class="flex items-center justify-between"><span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-caption">IBM</span><span class="material-symbols-outlined text-primary" data-icon="workspace_premium">workspace_premium</span></div><div><h4 class="font-headline-sm text-headline-sm text-primary mb-2" data-i18n="ibm_cert_title">IBM Enterprise Design Thinking</h4><p class="font-body-md text-body-md text-on-surface-variant" data-i18n="ibm_cert_desc">Co-Creator, Design Thinker, AI Teams, and Project Management certifications.</p></div></div><div class="bg-surface-container-low border border-outline-variant rounded-xl p-6 flex flex-col justify-between space-y-4"><div class="flex items-center justify-between"><span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-caption">MS in HCI</span><span class="material-symbols-outlined text-primary" data-icon="school">school</span></div><div><h4 class="font-headline-sm text-headline-sm text-primary mb-2" data-i18n="uu_cert_title">Uppsala University (MS in HCI)</h4><p class="font-body-md text-body-md text-on-surface-variant" data-i18n="uu_cert_desc">Advanced Interaction Design, Embodied Interaction, Scientific Methods in HCI, Usability Evaluation.</p></div></div></div></div></section>
+<!-- Beyond the Pixels Playful Section -->
+<section class="py-16 md:py-section-gap border-t border-outline-variant/40 reveal-on-scroll" id="about">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div class="space-y-3">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">Human Behind the System</span>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-primary">Beyond the Pixels</h2>
+</div>
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-outline-variant bg-surface-container-low font-label-md text-label-md text-primary hover:bg-primary hover:text-on-primary spring-btn cursor-pointer" onclick="openTerminalModal()">
+<span class="material-symbols-outlined text-lg" data-icon="terminal">terminal</span>
+<span>Do you write Hello World too?</span>
+</button>
+</div>
+<!-- Interactive Flip Cards -->
+<div class="grid grid-cols-1 gap-gutter md:grid-cols-2">
+<!-- Card 1: Discgolf -->
+<div class="flip-card perspective-1000 h-64 cursor-pointer" id="discgolf-card" onclick="triggerDiscgolfBonk(event, this)">
+<div class="flip-card-inner relative w-full h-full">
+<div class="flip-card-front absolute inset-0 bg-surface-container-low border border-outline-variant rounded-xl p-6 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<span class="font-label-md text-label-md text-secondary">Outdoor Precision</span>
+<span class="material-symbols-outlined text-primary" data-icon="park">park</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Discgolf</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">"I'm just here to hit trees."</p>
+</div>
+<span class="font-caption text-caption text-outline">Hover to flip • Click to throw →</span>
+</div>
+<div class="flip-card-back absolute inset-0 bg-primary text-on-primary rounded-xl p-6 flex flex-col justify-between">
+<span class="font-label-md text-label-md text-primary-fixed">Uppsala Courses</span>
+<p class="font-body-md text-body-md">
+                Nothing teaches iterative trajectory correction faster than a wooded Swedish fairway and a stable midrange disc.
+              </p>
+<span class="font-caption text-caption text-primary-fixed-dim">Click for a tree bonk 🌲</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Guitar & Cycling -->
+<div class="flip-card perspective-1000 h-64 cursor-pointer" onclick="this.classList.toggle('is-flipped')"><div class="flip-card-inner relative w-full h-full"><div class="flip-card-front absolute inset-0 bg-surface-container-low border border-outline-variant rounded-xl p-6 flex flex-col justify-between"><div class="flex justify-between items-start"><span class="font-label-md text-label-md text-secondary">Rhythm &amp; Endurance</span><span class="material-symbols-outlined text-primary" data-icon="music_note">music_note</span></div><div><h3 class="font-headline-sm text-headline-sm text-primary">Guitar &amp; Cycling</h3><p class="font-body-md text-body-md text-on-surface-variant mt-1">Acoustic chords &amp; Nordic trails</p></div><span class="font-caption text-caption text-outline">Hover or tap to flip →</span></div><div class="flip-card-back absolute inset-0 bg-primary text-on-primary rounded-xl p-6 flex flex-col justify-between"><span class="font-label-md text-label-md text-primary-fixed">Creative Recharge</span><p class="font-body-md text-body-md">Unplugging with fingerstyle guitar sessions and long-distance cycling routes around Uppsala and Stockholm.</p><span class="font-caption text-caption text-primary-fixed-dim">Tap to flip back</span></div></div></div>
+<!-- Card 3: Bouldering & Board Games -->
+<div class="flip-card perspective-1000 h-64 cursor-pointer" onclick="this.classList.toggle('is-flipped')"><div class="flip-card-inner relative w-full h-full"><div class="flip-card-front absolute inset-0 bg-surface-container-low border border-outline-variant rounded-xl p-6 flex flex-col justify-between"><div class="flex justify-between items-start"><span class="font-label-md text-label-md text-secondary">Problem Solving</span><span class="material-symbols-outlined text-primary" data-icon="extension">extension</span></div><div><h3 class="font-headline-sm text-headline-sm text-primary">Bouldering &amp; Board Games</h3><p class="font-body-md text-body-md text-on-surface-variant mt-1">Route reading &amp; strategic play</p></div><span class="font-caption text-caption text-outline">Hover or tap to flip →</span></div><div class="flip-card-back absolute inset-0 bg-primary text-on-primary rounded-xl p-6 flex flex-col justify-between"><span class="font-label-md text-label-md text-primary-fixed">Tactical Thinking</span><p class="font-body-md text-body-md">Whether solving a tricky V5 boulder problem or navigating complex tabletop mechanics, iteration is everything.</p><span class="font-caption text-caption text-primary-fixed-dim">Tap to flip back</span></div></div></div>
+<!-- Card 4: Shito-Ryu Karate & Snake Apdex -->
+<div class="flip-card perspective-1000 h-64 cursor-pointer" onclick="openSnakeModal()"><div class="flip-card-inner relative w-full h-full"><div class="flip-card-front absolute inset-0 bg-surface-container-low border border-outline-variant rounded-xl p-6 flex flex-col justify-between"><div class="flex justify-between items-start"><span class="font-label-md text-label-md text-secondary">Martial Arts &amp; HCI</span><span class="material-symbols-outlined text-primary" data-icon="self_improvement">self_improvement</span></div><div><h3 class="font-headline-sm text-headline-sm text-primary">Shito-Ryu Karate &amp; Snake Apdex</h3><p class="font-body-md text-body-md text-on-surface-variant mt-1">Discipline, Kata &amp; 0.85 Apdex Score</p></div><span class="font-caption text-caption text-outline">Hover to flip • Click to play Snake 🐍</span></div><div class="flip-card-back absolute inset-0 bg-primary text-on-primary rounded-xl p-6 flex flex-col justify-between"><span class="font-label-md text-label-md text-primary-fixed">Precision &amp; Telemetry</span><p class="font-body-md text-body-md">Practicing calm focus in kata while benchmarking cross-generational input latency in a 3-Gen Snake Game study.</p><span class="font-caption text-caption text-primary-fixed-dim">Click to launch Snake Apdex →</span></div></div></div></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest full-width py-16 md:py-section-gap border-t border-outline-variant/40" id="contact">
+<div class="flex flex-col md:flex-row justify-between items-start w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto gap-element-gap">
+<div class="space-y-4 max-w-md">
+<div class="font-headline-sm text-headline-sm text-primary">Sameer Mishra</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Senior Product, Service &amp; UX Designer based in Uppsala / Stockholm, Sweden. Available for strategic product leadership and consultancy.
+        </p>
+<div class="flex flex-col gap-1 font-body-md text-body-md text-primary">
+<button class="reveal-contact hover:opacity-70 transition-opacity" data-reveal="email" type="button"><span class="material-symbols-outlined" aria-hidden="true">mail</span><span data-reveal-text>Show email</span></button>
+<button class="reveal-contact hover:opacity-70 transition-opacity" data-reveal="phone" type="button"><span class="material-symbols-outlined" aria-hidden="true">call</span><span data-reveal-text>Show phone</span></button>
+</div>
+</div>
+<div class="flex flex-col md:items-end gap-4">
+<div class="flex flex-wrap gap-6 font-body-md text-body-md">
+<a class="text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="https://github.com/samdimmortal" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="text-on-surface-variant hover:opacity-70 transition-opacity" href="https://www.linkedin.com/in/sameer-mishra-8378b431/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="text-primary font-bold hover:opacity-70 transition-opacity" href="about.html">Contact</a>
+</div>
+<p class="font-caption text-caption text-on-surface-variant">
+          © 2024 Sameer Mishra. Stockholm, Sweden.
+        </p>
+</div>
+</div>
+</footer>
+<!-- Interactive "Hello World" Terminal Modal -->
+<div aria-labelledby="terminal-modal-title" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/50 backdrop-blur-sm p-4" id="terminal-modal" role="dialog">
+<div class="bg-tertiary text-on-tertiary border border-outline rounded-xl max-w-xl w-full shadow-lg overflow-hidden font-mono text-sm">
+<div class="flex items-center justify-between px-4 py-3 bg-tertiary-container border-b border-outline/40">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error/80"></span>
+<span class="w-3 h-3 rounded-full bg-primary-fixed-dim"></span>
+<span class="w-3 h-3 rounded-full bg-secondary-fixed"></span>
+<span class="ml-2 text-xs text-tertiary-fixed-dim" id="terminal-modal-title">sameer@stockholm-studio:~</span>
+</div>
+<button aria-label="Close terminal" class="text-tertiary-fixed-dim hover:text-on-tertiary cursor-pointer px-1" onclick="closeTerminalModal()">✕</button>
+</div>
+<div class="p-5 space-y-3 max-h-72 overflow-y-auto" id="terminal-output">
+<p class="text-primary-fixed">$ echo "Hello, World! 👋"</p>
+<p class="text-tertiary-fixed">Yes! From C++ and Python telemetry scripts to accessible semantic HTML/CSS—understanding the medium makes for better design systems.</p>
+<p class="text-tertiary-fixed-dim text-xs">Type or click a command: <span class="text-primary-fixed">hello</span>, <span class="text-primary-fixed">snake</span>, <span class="text-primary-fixed">discgolf</span>, <span class="text-primary-fixed">karate</span>, <span class="text-primary-fixed">clear</span></p>
+</div>
+<div class="px-5 pb-3 flex flex-wrap gap-2">
+<button class="px-2.5 py-1 rounded bg-tertiary-container hover:bg-primary text-primary-fixed text-xs cursor-pointer transition-colors" onclick="runTerminalCmd('hello')">hello</button>
+<button class="px-2.5 py-1 rounded bg-tertiary-container hover:bg-primary text-primary-fixed text-xs cursor-pointer transition-colors" onclick="runTerminalCmd('snake')">snake</button>
+<button class="px-2.5 py-1 rounded bg-tertiary-container hover:bg-primary text-primary-fixed text-xs cursor-pointer transition-colors" onclick="runTerminalCmd('discgolf')">discgolf</button>
+<button class="px-2.5 py-1 rounded bg-tertiary-container hover:bg-primary text-primary-fixed text-xs cursor-pointer transition-colors" onclick="runTerminalCmd('karate')">karate</button>
+<button class="px-2.5 py-1 rounded bg-tertiary-container hover:bg-primary text-primary-fixed text-xs cursor-pointer transition-colors" onclick="runTerminalCmd('clear')">clear</button>
+</div>
+<form class="flex items-center gap-2 px-5 py-3 border-t border-outline/40 bg-tertiary-container/50" onsubmit="handleTerminalSubmit(event)">
+<span class="text-primary-fixed">$</span>
+<input aria-label="Terminal command input" autocomplete="off" class="w-full bg-transparent border-none text-on-tertiary placeholder-tertiary-fixed-dim focus:outline-none focus:ring-0 text-sm p-0" id="terminal-input" placeholder="Type a command..." type="text">
+</form>
+</div>
+</div>
+<!-- Playable Classic "Snake Apdex" Mini-Game Modal -->
+<div aria-labelledby="snake-modal-title" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/50 backdrop-blur-sm p-4" id="snake-modal" role="dialog">
+<div class="bg-surface border border-outline-variant rounded-xl max-w-sm w-full p-6 shadow-lg">
+<div class="flex items-center justify-between mb-4">
+<div>
+<span class="font-label-md text-caption text-secondary uppercase tracking-wider">Nokia 3310 Edition</span>
+<h3 class="font-headline-sm text-headline-sm text-primary" id="snake-modal-title">Snake Apdex</h3>
+</div>
+<button aria-label="Close Snake game" class="p-1.5 rounded-lg border border-outline-variant text-on-surface-variant hover:text-primary cursor-pointer" onclick="closeSnakeModal()">
+<span class="material-symbols-outlined text-lg" data-icon="close">close</span>
+</button>
+</div>
+<!-- Live Apdex Score Counter -->
+<div class="flex items-center justify-between bg-surface-container-low border border-outline-variant rounded-lg px-3.5 py-2 mb-4 font-mono text-xs text-primary">
+<span>Score: <strong id="snake-score">0</strong></span>
+<span>Apdex: <strong id="snake-apdex">0.85</strong></span>
+</div>
+<!-- Nokia Green-Screen Canvas -->
+<div class="flex justify-center bg-[#9bbc0f] border-4 border-[#0f380f] rounded-lg p-2 mb-4 shadow-inner">
+<canvas height="240" id="snake-canvas" width="240"></canvas>
+</div>
+<!-- On-screen D-Pad Controls -->
+<div class="flex flex-col items-center gap-1.5 mb-3">
+<button aria-label="Move Up" class="w-10 h-9 rounded bg-surface-container-low border border-outline-variant text-primary hover:bg-primary hover:text-on-primary flex items-center justify-center cursor-pointer" onclick="setSnakeDir(0, -1)">▲</button>
+<div class="flex gap-1.5">
+<button aria-label="Move Left" class="w-10 h-9 rounded bg-surface-container-low border border-outline-variant text-primary hover:bg-primary hover:text-on-primary flex items-center justify-center cursor-pointer" onclick="setSnakeDir(-1, 0)">◀</button>
+<button aria-label="Move Down" class="w-10 h-9 rounded bg-surface-container-low border border-outline-variant text-primary hover:bg-primary hover:text-on-primary flex items-center justify-center cursor-pointer" onclick="setSnakeDir(0, 1)">▼</button>
+<button aria-label="Move Right" class="w-10 h-9 rounded bg-surface-container-low border border-outline-variant text-primary hover:bg-primary hover:text-on-primary flex items-center justify-center cursor-pointer" onclick="setSnakeDir(1, 0)">▶</button>
+</div>
+</div>
+<div class="flex items-center justify-between text-caption font-caption text-on-surface-variant">
+<span>Use Arrow Keys or D-Pad</span>
+<button class="text-primary font-bold hover:underline cursor-pointer" onclick="resetSnakeGame()">Restart</button>
+</div>
+</div>
+</div>
+<!-- Floating Toast Container -->
+<div aria-live="polite" class="fixed bottom-6 right-6 z-50 hidden max-w-sm bg-primary text-on-primary px-5 py-3.5 rounded-xl shadow-lg border border-primary-fixed/30 font-body-md text-body-md" id="toast-banner" role="status"></div>
+<script>
+    // 1. Language Toggle (EN | SV)
+    const translations = {
+      en: {
+        nav_cta: "Get in touch",
+        hero_location: "Uppsala / Stockholm, Sweden",
+        hero_title: "Sameer Mishra — Senior Product, Service & UX Designer",
+        hero_subtitle: "Adaptable. Innovative. Kind. — Uppsala University (MS in HCI) alumnus architecting evidence-based digital ecosystems across HealthTech, FinTech, Automotive, and Defense. Bridging strategic systems thinking with human-centric craft.",
+        hero_cta_primary: "Explore Case Studies",
+        hero_cta_secondary: "Design Process",
+        work_eyebrow: "Selected Work (2018 — 2024)",
+        work_title: "Complete Case Studies Hub",
+        process_eyebrow: "Methodology & Leadership",
+        process_title: "Evidence-Based Design Governance"
+      },
+      sv: {
+        nav_cta: "Kontakta mig",
+        hero_location: "Uppsala / Stockholm, Sverige",
+        hero_title: "Sameer Mishra — Senior Produkt-, Tjänste- & UX-designer",
+        hero_subtitle: "Anpassningsbar. Innovativ. Vänlig. — Uppsala universitet (MS i MDI) alumn som skapar evidensbaserade digitala ekosystem inom HealthTech, FinTech, Fordon och Försvar.",
+        hero_cta_primary: "Utforska Case Studies",
+        hero_cta_secondary: "Designprocess",
+        work_eyebrow: "Utvalda Projekt (2018 — 2024)",
+        work_title: "Komplett Case Study-hubb",
+        process_eyebrow: "Metodik & Ledarskap",
+        process_title: "Evidensbaserad Designstyrning"
+      }
+    };
+
+    function setLanguage(lang) {
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+      const btnEn = document.getElementById('lang-en');
+      const btnSv = document.getElementById('lang-sv');
+      if (lang === 'en') {
+        btnEn.className = "px-3 py-1 rounded-full font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer";
+        btnSv.className = "px-3 py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all cursor-pointer";
+      } else {
+        btnSv.className = "px-3 py-1 rounded-full font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer";
+        btnEn.className = "px-3 py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all cursor-pointer";
+      }
+    }
+
+    // 2. Curious Generalist Pill Cycler
+    const facts = [
+      "10+ Years in IT & UX",
+      "Shito-Ryu Karateka",
+      "Discgolf: Here to hit trees",
+      "Head Chef & Dog Shelter Volunteer"
+    ];
+    let factIndex = 0;
+    function cycleFact() {
+      factIndex = (factIndex + 1) % facts.length;
+      document.getElementById('curious-fact').textContent = facts[factIndex];
+    }
+
+    // 3. Category Filter Tabs
+    function filterProjects(category) {
+      document.querySelectorAll('.filter-tab').forEach(tab => {
+        if (tab.getAttribute('data-filter') === category) {
+          tab.className = "filter-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer";
+        } else {
+          tab.className = "filter-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/60 transition-all cursor-pointer";
+        }
+      });
+
+      document.querySelectorAll('.project-card').forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // 5. Interactive 3-Phase Process Toggle
+    const processPhases = {
+      discover: {
+        badge: "Phase 01 — Discovery",
+        heading: "IBM Design Thinking & Field Ethnography",
+        desc: "Aligning cross-functional engineering, product, and clinical/business stakeholders through structured Hills, Empathy Maps, and 28+ contextual user interviews.",
+        tags: [
+          { label: "Framework", val: "IBM Design Thinking" },
+          { label: "Artifact", val: "Service Blueprints" },
+          { label: "Leadership", val: "Stakeholder Alignment" }
+        ]
+      },
+      design: {
+        badge: "Phase 02 — Design",
+        heading: "Systems Architecture & Inclusive Craft",
+        desc: "Translating complex service blueprints into scalable design systems, high-contrast WCAG 2.2 AA interfaces, and zero-look ergonomic prototypes.",
+        tags: [
+          { label: "Standard", val: "WCAG 2.2 AA" },
+          { label: "Artifact", val: "Design Systems" },
+          { label: "Focus", val: "Cognitive Ergonomics" }
+        ]
+      },
+      validate: {
+        badge: "Phase 03 — Validate",
+        heading: "Quantitative Telemetry & Usability",
+        desc: "Measuring real-world impact through System Usability Scale (SUS) benchmarks, A/B experimentation, Apdex scoring, and GA4 funnel optimization.",
+        tags: [
+          { label: "Benchmark", val: "SUS & Apdex" },
+          { label: "Experimentation", val: "A/B Testing" },
+          { label: "Analytics", val: "GA4 Telemetry" }
+        ]
+      }
+    };
+
+    function setProcessPhase(phase) {
+      const data = processPhases[phase];
+      document.getElementById('phase-badge').textContent = data.badge;
+      document.getElementById('phase-heading').textContent = data.heading;
+      document.getElementById('phase-desc').textContent = data.desc;
+      document.getElementById('phase-tags').innerHTML = data.tags.map(t => `
+        <div>
+          <div class="font-label-md text-label-md text-primary">${t.label}</div>
+          <div class="font-body-md text-body-md text-on-surface-variant">${t.val}</div>
+        </div>
+      `).join('');
+
+      document.querySelectorAll('.phase-btn').forEach(btn => {
+        if (btn.getAttribute('data-phase') === phase) {
+          btn.className = "phase-btn spring-btn px-5 py-2.5 rounded-lg font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer";
+        } else {
+          btn.className = "phase-btn spring-btn px-5 py-2.5 rounded-lg font-label-md text-label-md bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-primary transition-all cursor-pointer";
+        }
+      });
+    }
+
+    // 6. Floating Toast Helper
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('toast-banner');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 4000);
+    }
+
+    // 7. Hero Spotlight Mouse Tracking
+    const heroSection = document.getElementById('hero-section');
+    if (heroSection && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      heroSection.addEventListener('mousemove', (e) => {
+        const rect = heroSection.getBoundingClientRect();
+        const x = ((e.clientX - rect.left) / rect.width) * 100;
+        const y = ((e.clientY - rect.top) / rect.height) * 100;
+        heroSection.style.setProperty('--mouse-x', `${x}%`);
+        heroSection.style.setProperty('--mouse-y', `${y}%`);
+      });
+    }
+
+    // 8. 3D Perspective Card Tilt on Case Study Cards (mouse only; touch is handled in site.js)
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+          const rotateX = ((y - centerY) / centerY) * -4.5;
+          const rotateY = ((x - centerX) / centerX) * 4.5;
+          card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+        });
+      });
+    }
+
+    // 9. Scroll-Triggered Reveals via IntersectionObserver
+    const revealEls = document.querySelectorAll('.reveal-on-scroll');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0, rootMargin: '0px 0px -60px 0px' });
+      revealEls.forEach(el => observer.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('is-visible'));
+    }
+
+    // 10. Playful Confetti Sparkle Interaction & Greeting Toast
+    function spawnConfettiBurst(originX, originY) {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const colors = ['#182442', '#505f76', '#bac6ec', '#dae2ff', '#d0e1fb'];
+      for (let i = 0; i < 18; i++) {
+        const piece = document.createElement('span');
+        piece.className = 'confetti-piece';
+        piece.style.left = `${originX}px`;
+        piece.style.top = `${originY}px`;
+        piece.style.backgroundColor = colors[i % colors.length];
+        const angle = (Math.PI * 2 * i) / 18 + (Math.random() * 0.4 - 0.2);
+        const distance = 50 + Math.random() * 70;
+        piece.style.setProperty('--tx', `${Math.cos(angle) * distance}px`);
+        piece.style.setProperty('--ty', `${Math.sin(angle) * distance - 20}px`);
+        piece.style.setProperty('--rot', `${Math.random() * 360}deg`);
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 1150);
+      }
+    }
+
+    function triggerConfetti(e) {
+      const btn = document.getElementById('say-hi-btn');
+      const label = document.getElementById('say-hi-label');
+      const greetings = ['Hej! 👋', 'Hello! ✨', 'Namaste! 🙏', 'Say Hi'];
+      const current = label.textContent;
+      const next = greetings[(greetings.indexOf(current) + 1) % greetings.length];
+      label.textContent = next;
+
+      showToast("Hej! / Hello! 👋 Always happy to chat design & systems.");
+
+      const rect = btn.getBoundingClientRect();
+      spawnConfettiBurst(rect.left + rect.width / 2, rect.top + rect.height / 2);
+    }
+
+    // 11. Interactive "Hello World" Terminal Modal
+    function openTerminalModal() {
+      const modal = document.getElementById('terminal-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => document.getElementById('terminal-input').focus(), 50);
+    }
+
+    function closeTerminalModal() {
+      const modal = document.getElementById('terminal-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function appendTerminalLine(text, cls = 'text-tertiary-fixed') {
+      const out = document.getElementById('terminal-output');
+      const p = document.createElement('p');
+      p.className = cls;
+      p.textContent = text;
+      out.appendChild(p);
+      out.scrollTop = out.scrollHeight;
+    }
+
+    function runTerminalCmd(rawCmd) {
+      const cmd = rawCmd.trim().toLowerCase();
+      if (!cmd) return;
+      if (cmd === 'clear') {
+        document.getElementById('terminal-output').innerHTML = '';
+        return;
+      }
+      appendTerminalLine(`$ ${cmd}`, 'text-primary-fixed');
+      const responses = {
+        hello: "Hej! 👋 Design systems, accessibility, and clean code—always happy to nerd out.",
+        discgolf: "🥏 *BONK!* Straight into the first birch tree on the Uppsala fairway.",
+        karate: "🥋 Shito-Ryu Kata: calm mind, sharp focus, zero wasted motion.",
+        snake: "🐍 Launching Nokia-style Snake Apdex mini-game..."
+      };
+      if (responses[cmd]) {
+        appendTerminalLine(responses[cmd]);
+        if (cmd === 'snake') {
+          setTimeout(() => {
+            closeTerminalModal();
+            openSnakeModal();
+          }, 450);
+        }
+      } else {
+        appendTerminalLine(`Command not found: ${cmd}. Try: hello, snake, discgolf, karate, clear`, 'text-error-container');
+      }
+    }
+
+    function handleTerminalSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('terminal-input');
+      runTerminalCmd(input.value);
+      input.value = '';
+    }
+
+    // 12. Playable Classic "Snake Apdex" Mini-Game
+    let snakeInterval = null;
+    let snake = [{ x: 6, y: 6 }];
+    let snakeDir = { x: 1, y: 0 };
+    let snakeFood = { x: 10, y: 6 };
+    let snakeScore = 0;
+    const gridSize = 15;
+    const tileSize = 16;
+
+    function openSnakeModal() {
+      const modal = document.getElementById('snake-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      resetSnakeGame();
+    }
+
+    function closeSnakeModal() {
+      const modal = document.getElementById('snake-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      clearInterval(snakeInterval);
+      snakeInterval = null;
+    }
+
+    function setSnakeDir(dx, dy) {
+      if (snakeDir.x === -dx && snakeDir.y === -dy) return;
+      snakeDir = { x: dx, y: dy };
+    }
+
+    function resetSnakeGame() {
+      clearInterval(snakeInterval);
+      snake = [{ x: 6, y: 6 }, { x: 5, y: 6 }, { x: 4, y: 6 }];
+      snakeDir = { x: 1, y: 0 };
+      snakeFood = { x: 11, y: 6 };
+      snakeScore = 0;
+      updateSnakeHUD();
+      drawSnake();
+      snakeInterval = setInterval(stepSnake, 150);
+    }
+
+    function updateSnakeHUD() {
+      document.getElementById('snake-score').textContent = snakeScore;
+      const apdex = Math.min(1.0, 0.85 + snakeScore * 0.01).toFixed(2);
+      document.getElementById('snake-apdex').textContent = apdex;
+    }
+
+    function stepSnake() {
+      const head = {
+        x: (snake[0].x + snakeDir.x + gridSize) % gridSize,
+        y: (snake[0].y + snakeDir.y + gridSize) % gridSize
+      };
+      if (snake.some(seg => seg.x === head.x && seg.y === head.y)) {
+        resetSnakeGame();
+        return;
+      }
+      snake.unshift(head);
+      if (head.x === snakeFood.x && head.y === snakeFood.y) {
+        snakeScore += 1;
+        updateSnakeHUD();
+        snakeFood = {
+          x: Math.floor(Math.random() * gridSize),
+          y: Math.floor(Math.random() * gridSize)
+        };
+      } else {
+        snake.pop();
+      }
+      drawSnake();
+    }
+
+    function drawSnake() {
+      const canvas = document.getElementById('snake-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#9bbc0f';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      ctx.fillStyle = '#306230';
+      ctx.fillRect(snakeFood.x * tileSize + 2, snakeFood.y * tileSize + 2, tileSize - 4, tileSize - 4);
+
+      ctx.fillStyle = '#0f380f';
+      snake.forEach((seg, idx) => {
+        ctx.fillRect(seg.x * tileSize + 1, seg.y * tileSize + 1, tileSize - 2, tileSize - 2);
+      });
+    }
+
+    // 13. Discgolf "Hit Trees" Micro-Gag
+    function triggerDiscgolfBonk(e, card) {
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        card.classList.remove('animate-wobble');
+        void card.offsetWidth;
+        card.classList.add('animate-wobble');
+      }
+      const badge = document.createElement('div');
+      badge.className = 'bonk-badge bg-primary text-on-primary px-3 py-1.5 rounded-full font-label-md text-label-md shadow-md';
+      badge.textContent = '🥏 + 🌲 BONK!';
+      badge.style.left = `${e.clientX}px`;
+      badge.style.top = `${e.clientY - 12}px`;
+      document.body.appendChild(badge);
+      setTimeout(() => badge.remove(), 1300);
+    }
+
+    // 14. Keyboard Accessibility (Escape to close modals, Arrow keys for Snake) & Konami Code
+    const konamiSeq = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
+    let konamiIdx = 0;
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeTerminalModal();
+        closeSnakeModal();
+        return;
+      }
+
+      const snakeModal = document.getElementById('snake-modal');
+      if (snakeModal && !snakeModal.classList.contains('hidden')) {
+        if (e.key === 'ArrowUp') { e.preventDefault(); setSnakeDir(0, -1); }
+        else if (e.key === 'ArrowDown') { e.preventDefault(); setSnakeDir(0, 1); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); setSnakeDir(-1, 0); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); setSnakeDir(1, 0); }
+      }
+
+      const keyLower = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+      if (keyLower === konamiSeq[konamiIdx]) {
+        konamiIdx++;
+        if (konamiIdx === konamiSeq.length) {
+          konamiIdx = 0;
+          showToast('Curious Generalist Mode Unlocked! ✨');
+          spawnConfettiBurst(window.innerWidth / 2, window.innerHeight / 2);
+        }
+      } else {
+        konamiIdx = 0;
+      }
+    });
+  </script>
+<script>if(typeof translations!=='undefined'){Object.assign(translations.en,{skills_eyebrow:"Capabilities & Credentials",skills_title:"Skills, Tools & Assessments",skills_tab_all:"All",skills_tab_methods:"Methods & Capabilities",skills_tab_tools:"Tools & Tech",skills_tab_coding:"Coding & Languages",skills_cat_methods:"Methods & Capabilities",skills_cat_tools:"Tools & Tech",skills_cat_coding:"Coding & Languages",skills_spoken_label:"Spoken Languages",assessments_title:"Alva Labs AB (Sweden) & IBM Certifications",alva_logic_title:"Alva Labs — Logic Assessment",alva_logic_desc:"Analytical & problem-solving evaluation (Alva Labs AB, Sweden).",alva_personality_title:"Alva Labs — Personality Profile",alva_personality_desc:"Behavioral & work-style assessment (Alva Labs AB, Sweden).",ibm_cert_title:"IBM Enterprise Design Thinking",ibm_cert_desc:"Co-Creator, Design Thinker, AI Teams, and Project Management certifications.",uu_cert_title:"Uppsala University (MS in HCI)",uu_cert_desc:"Advanced Interaction Design, Embodied Interaction, Scientific Methods in HCI, Usability Evaluation."});Object.assign(translations.sv,{skills_eyebrow:"Kompetenser & Meriter",skills_title:"Färdigheter, Verktyg & Tester",skills_tab_all:"Alla",skills_tab_methods:"Metoder & Förmågor",skills_tab_tools:"Verktyg & Teknik",skills_tab_coding:"Kodning & Språk",skills_cat_methods:"Metoder & Förmågor",skills_cat_tools:"Verktyg & Teknik",skills_cat_coding:"Kodning & Språk",skills_spoken_label:"Talade Språk",assessments_title:"Alva Labs AB (Sverige) & IBM-certifieringar",alva_logic_title:"Alva Labs — Logiskt Test",alva_logic_desc:"Analytisk & problemlösande utvärdering (Alva Labs AB, Sverige).",alva_personality_title:"Alva Labs — Personlighetsprofil",alva_personality_desc:"Beteende- & arbetsstilsbedömning (Alva Labs AB, Sverige).",ibm_cert_title:"IBM Enterprise Design Thinking",ibm_cert_desc:"Certifieringar inom Co-Creator, Design Thinker, AI Teams och Projektledning.",uu_cert_title:"Uppsala universitet (MS i MDI)",uu_cert_desc:"Avancerad interaktionsdesign, förkroppsligad interaktion, vetenskapliga metoder i MDI, användbarhetsutvärdering."});}function filterSkills(cat){document.querySelectorAll('.skill-tab').forEach(tab=>{if(tab.getAttribute('data-skill-filter')===cat){tab.className="skill-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer";}else{tab.className="skill-tab spring-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:text-primary border border-outline-variant/60 transition-all cursor-pointer";}});document.querySelectorAll('.skill-group').forEach(grp=>{if(cat==='all'||grp.getAttribute('data-skill-category')===cat){grp.classList.remove('hidden');}else{grp.classList.add('hidden');}});}</script>
+<script src="assets/js/site.js"></script>
+</body></html>

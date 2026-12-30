@@ -1,0 +1,283 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Unified Audio Ecosystem — Sameer Mishra</title>
+<meta content="Case study: Unified Audio &amp; Car Mode, one interface for music, audiobooks and driving." name="description">
+<link href="https://samdimmortal.github.io/Portfolio/case-studies/unified-audio-car-mode.html" rel="canonical">
+<meta content="Unified Audio Ecosystem — Sameer Mishra" property="og:title">
+<meta content="Case study: Unified Audio &amp; Car Mode, one interface for music, audiobooks and driving." property="og:description">
+<meta content="website" property="og:type">
+<meta content="https://samdimmortal.github.io/Portfolio/case-studies/unified-audio-car-mode.html" property="og:url">
+<meta content="https://samdimmortal.github.io/Portfolio/assets/img/social-preview.png" property="og:image">
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..700;1,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="../assets/css/site.css" rel="stylesheet">
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<header class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto py-6">
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed tracking-tight hover:opacity-70 transition-opacity duration-300" href="../index.html">
+        Sameer Mishra
+      </a>
+<nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed border-b-2 border-primary pb-1 cursor-pointer transition-all active:scale-95" data-en="Work" data-sv="Arbete" href="../work.html">Work</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary hover:opacity-70 transition-opacity duration-300 cursor-pointer transition-all active:scale-95" data-en="About" data-sv="Om" href="../about.html">About</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary hover:opacity-70 transition-opacity duration-300 cursor-pointer transition-all active:scale-95" data-en="Process" data-sv="Process" href="../process.html">Process</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary hover:opacity-70 transition-opacity duration-300 cursor-pointer transition-all active:scale-95" data-en="Leadership" data-sv="Ledarskap" href="../leadership.html">Leadership</a>
+</nav>
+<div class="flex items-center gap-4 md:gap-6">
+<!-- EN | SV Language Toggle -->
+<div aria-label="Language switcher" class="flex items-center bg-surface-container-low rounded-lg p-1 border border-outline-variant/40" role="group">
+<button class="px-2.5 py-1 rounded font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer" id="lang-en" onclick="setLanguage('en')" type="button">EN</button>
+<button class="px-2.5 py-1 rounded font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all cursor-pointer" id="lang-sv" onclick="setLanguage('sv')" type="button">SV</button>
+</div>
+<a class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 bg-primary text-on-primary font-label-md text-label-md rounded hover:opacity-90 transition-opacity duration-300 cursor-pointer active:scale-95" data-en="Get in touch" data-sv="Kontakta mig" href="../about.html">
+          Get in touch
+        </a>
+</div>
+</div>
+</header>
+<main class="w-full" id="work">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-gutter pt-16 md:pt-24 pb-16 md:pb-section-gap">
+<div class="max-w-4xl">
+<p class="font-label-md text-label-md text-surface-tint mb-6 tracking-widest" data-en="MULTI-MODAL MEDIA &amp; AUTOMOTIVE UX / AUDIO ECOSYSTEM" data-sv="MULTIMODAL MEDIA &amp; FORDONS-UX / LJUD-EKOSYSTEM">
+          MULTI-MODAL MEDIA &amp; AUTOMOTIVE UX / AUDIO ECOSYSTEM
+        </p>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-8" data-en="Unified Audio Ecosystem: Seamless Transition from Personal Listening to Car Mode" data-sv="Enhetligt ljudekosystem: Sömlös övergång från personligt lyssnande till billäge">
+          Unified Audio Ecosystem: Seamless Transition from Personal Listening to Car Mode
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mb-14" data-en="Architecting a cohesive cross-modal media experience—uniting music streaming, long-form audiobooks, curated library discovery, and distraction-free automotive controls." data-sv="Arkitekturen bakom en sammanhållen multimodal medieupplevelse—som förenar musikstreaming, långa ljudböcker, kurerad biblioteksupptäckt och distraktionsfria fordonskontroller.">
+          Architecting a cohesive cross-modal media experience—uniting music streaming, long-form audiobooks, curated library discovery, and distraction-free automotive controls.
+        </p>
+</div>
+<!-- 4-Column Key Metrics Strip -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 pt-10 border-t border-outline-variant/50">
+<div class="bg-surface-container-low p-6 rounded-lg border border-outline-variant/30">
+<p class="font-headline-md text-headline-md text-primary mb-1" data-en="4 Modes" data-sv="4 Lägen">4 Modes</p>
+<p class="font-body-md text-body-md text-on-surface-variant" data-en="Music, Books, Car &amp; Library" data-sv="Musik, Böcker, Bil &amp; Bibliotek">Music, Books, Car &amp; Library</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-lg border border-outline-variant/30">
+<p class="font-headline-md text-headline-md text-primary mb-1" data-en="Zero-Look" data-sv="Utan att titta">Zero-Look</p>
+<p class="font-body-md text-body-md text-on-surface-variant" data-en="Automotive Ergonomics" data-sv="Ergonomi för fordon">Automotive Ergonomics</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-lg border border-outline-variant/30">
+<p class="font-headline-md text-headline-md text-primary mb-1">1.0x–2.0x</p>
+<p class="font-body-md text-body-md text-on-surface-variant" data-en="Adaptive Audiobook Pacing" data-sv="Adaptiv ljudbokstakt">Adaptive Audiobook Pacing</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-lg border border-outline-variant/30">
+<p class="font-headline-md text-headline-md text-primary mb-1" data-en="1-Tap" data-sv="1-Tryck">1-Tap</p>
+<p class="font-body-md text-body-md text-on-surface-variant" data-en="Voice &amp; Quick Access" data-sv="Röst &amp; snabbåtkomst">Voice &amp; Quick Access</p>
+</div>
+</div>
+</section>
+<!-- Section 01 / THE CHALLENGE -->
+<section class="bg-surface-container-low py-16 md:py-section-gap" id="process">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-gutter mb-14">
+<div class="lg:col-span-5">
+<p class="font-label-md text-label-md text-surface-tint mb-4" data-en="01 / THE CHALLENGE" data-sv="01 / UTMANINGEN">01 / THE CHALLENGE</p>
+<h2 class="font-headline-md text-headline-md text-primary" data-en="Fragmented Listening &amp; Driver Distraction" data-sv="Fragmenterat lyssnande &amp; förardistraktion">
+              Fragmented Listening &amp; Driver Distraction
+            </h2>
+</div>
+<div class="lg:col-span-7 flex items-center">
+<p class="font-body-lg text-body-lg text-on-surface-variant" data-en="Modern listeners constantly shift between quick music sessions, deep-focus audiobooks, and daily commutes. When these contexts live in siloed interfaces with inconsistent controls, cognitive load spikes—creating friction at the desk and genuine safety risks behind the wheel." data-sv="Moderna lyssnare växlar ständigt mellan korta musikpass, djupt fokuserade ljudböcker och dagliga pendlingar. När dessa sammanhang lever i isolerade gränssnitt med inkonsekventa kontroller ökar den kognitiva belastningen—vilket skapar friktion vid skrivbordet och verkliga säkerhetsrisker bakom ratten.">
+              Modern listeners constantly shift between quick music sessions, deep-focus audiobooks, and daily commutes. When these contexts live in siloed interfaces with inconsistent controls, cognitive load spikes—creating friction at the desk and genuine safety risks behind the wheel.
+            </p>
+</div>
+</div>
+<!-- 3 Challenge Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-gutter">
+<article class="bg-surface-container-lowest p-8 rounded-lg border border-outline-variant/40 flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded bg-primary-fixed flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined">sync_alt</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3" data-en="Context Switching" data-sv="Kontextväxling">Context Switching</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" data-en="Seamlessly preserving playback state across music, audiobooks, and driving." data-sv="Bevarar uppspelningsläget sömlöst mellan musik, ljudböcker och bilkörning.">
+                Seamlessly preserving playback state across music, audiobooks, and driving.
+              </p>
+</div>
+</article>
+<article class="bg-surface-container-lowest p-8 rounded-lg border border-outline-variant/40 flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded bg-primary-fixed flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined">directions_car</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3" data-en="Automotive Safety" data-sv="Fordonssäkerhet">Automotive Safety</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" data-en="Oversized touch targets, high-contrast controls, and voice-first commands to minimize eyes-off-road time." data-sv="Extra stora tryckytor, högkontrastkontroller och röststyrning för att minimera tiden med blicken bort från vägen.">
+                Oversized touch targets, high-contrast controls, and voice-first commands to minimize eyes-off-road time.
+              </p>
+</div>
+</article>
+<article class="bg-surface-container-lowest p-8 rounded-lg border border-outline-variant/40 flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded bg-primary-fixed flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined">layers</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3" data-en="Content Density" data-sv="Innehållstäthet">Content Density</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" data-en="Balancing rich chapter navigation and queue management without cluttering the primary player." data-sv="Balanserar rik kapitelnavigering och köhantering utan att belamra den primära spelaren.">
+                Balancing rich chapter navigation and queue management without cluttering the primary player.
+              </p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Section 02 / UNIFIED DISCOVERY -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-gutter py-16 md:py-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-gutter items-center">
+<div class="lg:col-span-6">
+<p class="font-label-md text-label-md text-surface-tint mb-4" data-en="02 / UNIFIED DISCOVERY" data-sv="02 / ENHETLIG UPPTÄCKT">02 / UNIFIED DISCOVERY</p>
+<h2 class="font-headline-md text-headline-md text-primary mb-6" data-en="Contextual Library &amp; Mood Filtering" data-sv="Kontextuellt bibliotek &amp; stämningfilter">
+            Contextual Library &amp; Mood Filtering
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6" data-en="Rather than separating music and spoken-word into rigid tabs, the unified Library surfaces both formats through intent-driven filters: All, Focus, Travel, and Relax." data-sv="Istället för att separera musik och talat innehåll i stela flikar lyfter det enhetliga biblioteket fram båda formaten genom avsiktsdrivna filter: Alla, Fokus, Resa och Avkoppling.">
+            Rather than separating music and spoken-word into rigid tabs, the unified Library surfaces both formats through intent-driven filters: All, Focus, Travel, and Relax.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant" data-en="A persistent 'Recently Played' rail anchors immediate resumption, while curated collections adapt to the listener's current environment—reducing search friction before a commute or deep-work block." data-sv="En beständig 'Nyligen spelat'-rad möjliggör omedelbar återupptagning, medan kurerade samlingar anpassas till lyssnarens aktuella miljö—vilket minskar sökfriktionen inför en pendling eller ett djupt arbetspass.">
+            A persistent 'Recently Played' rail anchors immediate resumption, while curated collections adapt to the listener's current environment—reducing search friction before a commute or deep-work block.
+          </p>
+</div>
+<div class="lg:col-span-6 flex flex-col items-center">
+<figure class="bg-surface-container-low p-6 md:p-10 rounded-xl border border-outline-variant/40 w-full flex flex-col items-center">
+<img loading="lazy" alt="Unified Library interface showing contextual mood filters and cross-format collection" class="w-full max-w-[300px] h-auto rounded-xl border border-outline-variant/50 object-contain" src="../assets/img/audio-library.webp">
+<figcaption class="font-caption text-caption text-on-surface-variant mt-5 text-center" data-en="Fig 01 — Unified Library with contextual mood filters (Focus, Travel, Relax) and cross-format collection." data-sv="Fig 01 — Enhetligt bibliotek med kontextuella stämningsfilter (Fokus, Resa, Avkoppling) och formatöverskridande samling.">
+              Fig 01 — Unified Library with contextual mood filters (Focus, Travel, Relax) and cross-format collection.
+            </figcaption>
+</figure>
+</div>
+</div>
+</section>
+<!-- Section 03 / FOCUSED LISTENING -->
+<section class="bg-surface-container-low py-16 md:py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="max-w-3xl mb-14">
+<p class="font-label-md text-label-md text-surface-tint mb-4" data-en="03 / FOCUSED LISTENING" data-sv="03 / FOKUSERAT LYSSNANDE">03 / FOCUSED LISTENING</p>
+<h2 class="font-headline-md text-headline-md text-primary" data-en="Tailored Playback for Music &amp; Long-Form Audio" data-sv="Skräddarsydd uppspelning för musik &amp; långa ljudformat">
+            Tailored Playback for Music &amp; Long-Form Audio
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-gutter">
+<!-- Left Card: Music Player -->
+<figure class="bg-surface-container-lowest p-6 md:p-10 rounded-xl border border-outline-variant/40 flex flex-col items-center justify-between">
+<img loading="lazy" alt="Music Player interface with immersive artwork and queue management" class="w-full max-w-[300px] h-auto rounded-xl border border-outline-variant/50 object-contain" src="../assets/img/audio-music-player.webp">
+<figcaption class="font-caption text-caption text-on-surface-variant mt-6 text-center max-w-sm" data-en="Fig 02 — Music Player: Immersive artwork, queue management, and persistent mini-player." data-sv="Fig 02 — Musikspelare: Omslutande omslag, köhantering och beständig minispelare.">
+              Fig 02 — Music Player: Immersive artwork, queue management, and persistent mini-player.
+            </figcaption>
+</figure>
+<!-- Right Card: Audiobooks -->
+<figure class="bg-surface-container-lowest p-6 md:p-10 rounded-xl border border-outline-variant/40 flex flex-col items-center justify-between">
+<img loading="lazy" alt="Audiobooks interface with variable speed, skip controls, sleep timer, and chapter progress" class="w-full max-w-[300px] h-auto rounded-xl border border-outline-variant/50 object-contain" src="../assets/img/audio-audiobooks.webp">
+<figcaption class="font-caption text-caption text-on-surface-variant mt-6 text-center max-w-sm" data-en="Fig 03 — Audiobooks: Variable speed (1.0x–2.0x), -10s/+30s skip controls, sleep timer, and chapter progress." data-sv="Fig 03 — Ljudböcker: Variabel hastighet (1.0x–2.0x), -10s/+30s hoppkontroller, insomningstimer och kapitelframsteg.">
+              Fig 03 — Audiobooks: Variable speed (1.0x–2.0x), -10s/+30s skip controls, sleep timer, and chapter progress.
+            </figcaption>
+</figure>
+</div>
+</div>
+</section>
+<!-- Section 04 / AUTOMOTIVE ERGONOMICS -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-gutter py-16 md:py-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-gutter items-center">
+<div class="lg:col-span-6 order-2 lg:order-1 flex flex-col items-center">
+<figure class="bg-surface-container-low p-6 md:p-10 rounded-xl border border-outline-variant/40 w-full flex flex-col items-center">
+<img loading="lazy" alt="Car Mode interface with oversized transport controls, Voice Command CTA, and 4-tile Quick Access" class="w-full max-w-[300px] h-auto rounded-xl border border-outline-variant/50 object-contain" src="../assets/img/audio-car-mode.webp">
+<figcaption class="font-caption text-caption text-on-surface-variant mt-5 text-center" data-en="Fig 04 — Car Mode: Oversized transport controls, Voice Command CTA, and 4-tile Quick Access." data-sv="Fig 04 — Billäge: Extra stora uppspelningskontroller, röstkommandoknapp och 4-rutors snabbåtkomst.">
+              Fig 04 — Car Mode: Oversized transport controls, Voice Command CTA, and 4-tile Quick Access.
+            </figcaption>
+</figure>
+</div>
+<div class="lg:col-span-6 order-1 lg:order-2">
+<p class="font-label-md text-label-md text-surface-tint mb-4" data-en="04 / AUTOMOTIVE ERGONOMICS" data-sv="04 / FORDONSERGONOMI">04 / AUTOMOTIVE ERGONOMICS</p>
+<h2 class="font-headline-md text-headline-md text-primary mb-6" data-en="Distraction-Free Car Mode" data-sv="Distraktionsfritt billäge">
+            Distraction-Free Car Mode
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6" data-en="When paired with a vehicle, the interface strips away dense metadata and transitions into a high-contrast, zero-look layout engineered for peripheral recognition." data-sv="När enheten paras ihop med ett fordon skalas tät metadata bort och gränssnittet övergår till en högkontrastlayout skapad för perifer igenkänning utan att behöva titta.">
+            When paired with a vehicle, the interface strips away dense metadata and transitions into a high-contrast, zero-look layout engineered for peripheral recognition.
+          </p>
+<ul class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">touch_app</span>
+<span data-en="Oversized play, pause, and skip targets minimize precision tapping on uneven roads." data-sv="Extra stora ytor för spela, pausa och hoppa över minimerar behovet av precisionstryck på ojämna vägar.">Oversized play, pause, and skip targets minimize precision tapping on uneven roads.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">mic</span>
+<span data-en="Prominent Voice Command button enables hands-free search and playback switching." data-sv="Framträdande röstkommandoknapp möjliggör handsfree-sökning och byte av uppspelning.">Prominent Voice Command button enables hands-free search and playback switching.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">grid_view</span>
+<span data-en="4-tile Quick Access grid surfaces Home, Work, Calls, and Library in a single glance." data-sv="4-rutors snabbåtkomst visar Hem, Arbete, Samtal och Bibliotek med en enda blick.">4-tile Quick Access grid surfaces Home, Work, Calls, and Library in a single glance.</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Section 05 / OUTCOMES -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-gutter pb-16 md:pb-section-gap" id="contact">
+<div class="bg-primary text-on-primary rounded-xl p-10 md:p-16 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-8">
+<div class="max-w-2xl">
+<p class="font-label-md text-label-md text-primary-fixed mb-3" data-en="05 / OUTCOMES &amp; NEXT STEPS" data-sv="05 / RESULTAT &amp; NÄSTA STEG">05 / OUTCOMES &amp; NEXT STEPS</p>
+<h2 class="font-headline-md text-headline-md text-on-primary mb-4" data-en="A cohesive audio ecosystem built for every context." data-sv="Ett sammanhållet ljudekosystem byggt för varje sammanhang.">
+            A cohesive audio ecosystem built for every context.
+          </h2>
+<p class="font-body-md text-body-md text-primary-fixed-dim" data-en="By unifying discovery, tailored playback, and automotive ergonomics, listeners move effortlessly from desk to driver's seat." data-sv="Genom att förena upptäckt, skräddarsydd uppspelning och fordonsergonomi rör sig lyssnare sömlöst från skrivbordet till förarsätet.">
+            By unifying discovery, tailored playback, and automotive ergonomics, listeners move effortlessly from desk to driver's seat.
+          </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<a class="px-6 py-3 bg-surface-container-lowest text-primary font-label-md text-label-md rounded hover:opacity-90 transition-opacity cursor-pointer" data-en="Explore More Case Studies" data-sv="Utforska fler fallstudier" href="../work.html">
+            Explore More Case Studies
+          </a>
+<a class="px-6 py-3 border border-primary-fixed text-on-primary font-label-md text-label-md rounded hover:bg-primary-container transition-colors cursor-pointer" data-en="Get in touch" data-sv="Kontakta mig" href="../about.html#contact">
+            Get in touch
+          </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest full-width py-16 md:py-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-start w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto gap-element-gap">
+<div>
+<p class="font-headline-sm text-headline-sm text-primary mb-2">Sameer Mishra</p>
+<p class="font-body-md text-body-md text-on-surface-variant" data-en="© 2024 Sameer Mishra. Stockholm, Sweden." data-sv="© 2024 Sameer Mishra. Stockholm, Sverige.">
+          © 2024 Sameer Mishra. Stockholm, Sweden.
+        </p>
+</div>
+<div class="flex items-center gap-8 font-body-md text-body-md">
+<a class="text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors transition-all duration-200" href="https://www.linkedin.com/in/sameer-mishra-8378b431/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors transition-all duration-200" data-en="Contact" data-sv="Kontakt" href="../about.html">Contact</a>
+</div>
+</div>
+</footer>
+<script>
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+
+      const enBtn = document.getElementById('lang-en');
+      const svBtn = document.getElementById('lang-sv');
+
+      if (lang === 'en') {
+        enBtn.className = 'px-2.5 py-1 rounded font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer';
+        svBtn.className = 'px-2.5 py-1 rounded font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all cursor-pointer';
+      } else {
+        svBtn.className = 'px-2.5 py-1 rounded font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer';
+        enBtn.className = 'px-2.5 py-1 rounded font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all cursor-pointer';
+      }
+
+      document.querySelectorAll('[data-en][data-sv]').forEach((el) => {
+        el.textContent = el.getAttribute(`data-${lang}`);
+      });
+    }
+  </script>
+<script src="../assets/js/site.js"></script>
+</body></html>

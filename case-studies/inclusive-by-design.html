@@ -1,0 +1,443 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Inclusive by Design — WCAG 2.2 AA Accessibility Showcase | Sameer Mishra</title>
+<meta content="Case study: Inclusive by Design, a WCAG 2.2 AA accessibility showcase." name="description">
+<link href="https://samdimmortal.github.io/Portfolio/case-studies/inclusive-by-design.html" rel="canonical">
+<meta content="Inclusive by Design — WCAG 2.2 AA Accessibility Showcase | Sameer Mishra" property="og:title">
+<meta content="Case study: Inclusive by Design, a WCAG 2.2 AA accessibility showcase." property="og:description">
+<meta content="website" property="og:type">
+<meta content="https://samdimmortal.github.io/Portfolio/case-studies/inclusive-by-design.html" property="og:url">
+<meta content="https://samdimmortal.github.io/Portfolio/assets/img/social-preview.png" property="og:image">
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..700;1,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="../assets/css/site.css" rel="stylesheet">
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+    }
+    body.visual-blackout {
+      background-color: #000000 !important;
+      color: #000000 !important;
+    }
+    body.visual-blackout * {
+      background-color: #000000 !important;
+      color: #000000 !important;
+      border-color: #000000 !important;
+      box-shadow: none !important;
+    }
+    body.visual-blackout img {
+      opacity: 0 !important;
+    }
+    body.visual-blackout *:focus-visible {
+      outline: 3px solid #ffffff !important;
+      outline-offset: 3px !important;
+      color: #ffffff !important;
+    }
+    body.visual-blackout #blackout-banner {
+      background-color: #182442 !important;
+      color: #ffffff !important;
+      border: 1px solid #ffffff !important;
+    }
+    body.visual-blackout #blackout-banner * {
+      background-color: transparent !important;
+      color: #ffffff !important;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<a class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-primary focus:text-on-primary focus:px-4 focus:py-2 focus:rounded font-label-md text-label-md" href="#main-content">
+    Skip to main content
+  </a>
+<!-- TopNavBar -->
+<header class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md docked full-width top-0 sticky z-40 flat no shadows">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto py-6">
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed tracking-tight hover:opacity-70 transition-opacity duration-300" href="../index.html">
+        Sameer Mishra
+      </a>
+<nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed border-b-2 border-primary pb-1 cursor-pointer transition-all active:scale-95" href="../work.html">Work</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary hover:opacity-70 transition-opacity duration-300 cursor-pointer active:scale-95" href="../about.html">About</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary hover:opacity-70 transition-opacity duration-300 cursor-pointer active:scale-95" href="../process.html">Process</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary hover:opacity-70 transition-opacity duration-300 cursor-pointer active:scale-95" href="../leadership.html">Leadership</a>
+</nav>
+<div class="flex items-center gap-4">
+<!-- Language Toggle (EN | SV) -->
+<div aria-label="Language selector" class="inline-flex items-center bg-surface-container-low rounded-lg p-1 border border-outline-variant/50" role="group">
+<button aria-pressed="true" class="px-2.5 py-1 rounded font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer" id="lang-en" onclick="setLanguage('en')" type="button">
+            EN
+          </button>
+<button aria-pressed="false" class="px-2.5 py-1 rounded font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all cursor-pointer" id="lang-sv" onclick="setLanguage('sv')" type="button">
+            SV
+          </button>
+</div>
+<a class="hidden sm:inline-flex items-center justify-center bg-primary text-on-primary px-5 py-2.5 rounded font-label-md text-label-md hover:opacity-90 transition-all active:scale-95" href="../about.html">
+          Get in touch
+        </a>
+</div>
+</div>
+</header>
+<main class="w-full" id="main-content">
+<!-- 1. Hero & Executive Summary -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-gutter pt-12 md:pt-20 pb-16 md:pb-[120px]" id="work">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-9">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-low border border-outline-variant rounded-full mb-6">
+<span aria-hidden="true" class="material-symbols-outlined text-primary text-base">accessibility_new</span>
+<span class="font-label-md text-label-md text-primary" data-i18n="hero_badge">WCAG 2.2 AA ACCESSIBILITY SHOWCASE</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6" data-i18n="hero_title">
+            Inclusive by Design
+          </h1>
+<p class="font-headline-sm text-headline-sm text-on-surface-variant max-w-3xl mb-8" data-i18n="hero_subtitle">
+            A living accessibility laboratory demonstrating how semantic HTML5 landmarks, keyboard ergonomics, and WCAG 2.2 AA contrast sustain an entire interface even under a full Visual Blackout mode.
+          </p>
+<div class="flex flex-wrap items-center gap-4">
+<button aria-pressed="false" class="inline-flex items-center gap-2 bg-primary text-on-primary px-6 py-3 rounded font-label-md text-label-md hover:opacity-90 transition-all active:scale-95 cursor-pointer" id="blackout-toggle" onclick="toggleBlackout()" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-lg">visibility_off</span>
+<span data-i18n="blackout_btn">Test Visual Blackout Mode</span>
+</button>
+<a class="inline-flex items-center gap-2 bg-transparent border border-outline text-primary px-6 py-3 rounded font-label-md text-label-md hover:bg-surface-container-low transition-all" href="#visual-evidence">
+<span aria-hidden="true" class="material-symbols-outlined text-lg">arrow_downward</span>
+<span data-i18n="evidence_btn">View Visual Evidence</span>
+</a>
+</div>
+</div>
+<!-- Executive Metadata Column -->
+<aside class="lg:col-span-3 bg-surface-container-low p-6 rounded-lg border border-outline-variant/60 space-y-5">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-1" data-i18n="meta_role_label">ROLE</p>
+<p class="font-body-md text-body-md text-on-surface font-medium" data-i18n="meta_role_val">Lead Product &amp; Service Designer</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-1" data-i18n="meta_framework_label">FRAMEWORK</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">IBM Enterprise Design Thinking</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-1" data-i18n="meta_standard_label">STANDARD</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">WCAG 2.2 Level AA &amp; WAI-ARIA</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-1" data-i18n="meta_stack_label">ARCHITECTURE</p>
+<p class="font-body-md text-body-md text-on-surface font-medium" data-i18n="meta_stack_val">Native HTML5 &amp; Semantic Primitives</p>
+</div>
+</aside>
+</div>
+</section>
+<!-- Blackout Active Banner (Visible only when Blackout Mode is active) -->
+<div class="hidden fixed bottom-6 right-6 z-50 p-4 rounded-lg shadow-lg max-w-sm" id="blackout-banner">
+<p class="font-label-md text-label-md mb-2" data-i18n="blackout_active_title">Visual Blackout Active</p>
+<p class="font-body-md text-body-md mb-3" data-i18n="blackout_active_desc">Screen is blacked out. Use Tab, Enter, or your screen reader to navigate.</p>
+<button class="px-4 py-2 rounded font-label-md text-label-md border border-white cursor-pointer" onclick="toggleBlackout()" type="button">
+<span data-i18n="blackout_exit">Restore Visuals</span>
+</button>
+</div>
+<!-- 2. IBM Enterprise Design Thinking — The Keys -->
+<section class="bg-surface-container-low py-16 md:py-[120px]" id="about">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="max-w-2xl mb-12">
+<p class="font-label-md text-label-md text-secondary mb-3" data-i18n="keys_eyebrow">IBM ENTERPRISE DESIGN THINKING</p>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-4" data-i18n="keys_title">
+            The Keys
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant" data-i18n="keys_intro">
+            Aligning multidisciplinary engineering and design around measurable human outcomes rather than compliance checklists.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Hills -->
+<article class="bg-surface-container-lowest p-8 rounded-lg border border-outline-variant/60 flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-6">
+<span aria-hidden="true" class="material-symbols-outlined">flag</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3" data-i18n="hills_title">Hills</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" data-i18n="hills_desc">
+                Prove that digital experiences remain 100% operable and understandable without sight, using native web primitives without heavy frameworks.
+              </p>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/40">
+<span class="font-caption text-caption text-secondary" data-i18n="hills_tag">Outcome: Zero-sight operability</span>
+</div>
+</article>
+<!-- Sponsor Users -->
+<article class="bg-surface-container-lowest p-8 rounded-lg border border-outline-variant/60 flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded bg-secondary-container text-on-secondary-fixed flex items-center justify-center mb-6">
+<span aria-hidden="true" class="material-symbols-outlined">group</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3" data-i18n="sponsor_title">Sponsor Users</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" data-i18n="sponsor_desc">
+                Screen reader users (VoiceOver, NVDA, Narrator, TalkBack) and keyboard-only navigators who rely on predictable focus order and landmarks.
+              </p>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/40">
+<span class="font-caption text-caption text-secondary" data-i18n="sponsor_tag">Co-creation: Assistive tech users</span>
+</div>
+</article>
+<!-- Playbacks -->
+<article class="bg-surface-container-lowest p-8 rounded-lg border border-outline-variant/60 flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center mb-6">
+<span aria-hidden="true" class="material-symbols-outlined">science</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3" data-i18n="playbacks_title">Playbacks</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" data-i18n="playbacks_desc">
+                Validated interactive Accessibility Labs: Keyboard &amp; Focus Inspector, 200% Text Reflow, Reduced Motion &amp; Live Regions, and Contrast Comparison.
+              </p>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/40">
+<span class="font-caption text-caption text-secondary" data-i18n="playbacks_tag">Validation: 4 Interactive Labs</span>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 3. The Loop (Observe -> Reflect -> Make) -->
+<section class="py-16 md:py-[120px]" id="process">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="max-w-2xl mb-12">
+<p class="font-label-md text-label-md text-secondary mb-3" data-i18n="loop_eyebrow">CONTINUOUS ITERATION</p>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-4" data-i18n="loop_title">
+            The Loop: Observe → Reflect → Make
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant" data-i18n="loop_intro">
+            Moving from automated audit scores to genuine human-centric usability through empirical observation and rapid prototyping.
+          </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Observe -->
+<div class="p-8 bg-surface-container-low rounded-lg border border-outline-variant/60">
+<div class="flex items-center justify-between mb-6">
+<span class="font-label-md text-label-md text-primary bg-primary-fixed px-3 py-1 rounded">01</span>
+<span aria-hidden="true" class="material-symbols-outlined text-primary">visibility</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3" data-i18n="observe_title">Observe</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" data-i18n="observe_desc">
+              Many "accessible" sites pass automated Lighthouse checks yet fail real-world screen reader and keyboard-only testing due to broken focus traps and missing landmarks.
+            </p>
+</div>
+<!-- Reflect -->
+<div class="p-8 bg-surface-container-low rounded-lg border border-outline-variant/60">
+<div class="flex items-center justify-between mb-6">
+<span class="font-label-md text-label-md text-primary bg-primary-fixed px-3 py-1 rounded">02</span>
+<span aria-hidden="true" class="material-symbols-outlined text-primary">psychology</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3" data-i18n="reflect_title">Reflect</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" data-i18n="reflect_desc">
+              Built a hands-on playground with native &lt;details&gt;, ARIA live regions, 44px touch targets, and a Visual Experience blackout toggle to test ergonomics firsthand.
+            </p>
+</div>
+<!-- Make -->
+<div class="p-8 bg-surface-container-low rounded-lg border border-outline-variant/60">
+<div class="flex items-center justify-between mb-6">
+<span class="font-label-md text-label-md text-primary bg-primary-fixed px-3 py-1 rounded">03</span>
+<span aria-hidden="true" class="material-symbols-outlined text-primary">build</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3" data-i18n="make_title">Make</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" data-i18n="make_desc">
+              Delivered a high-contrast editorial showcase featuring live contrast ratio badges, keyboard-navigable tabs, and an interactive guided tour.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Visual Evidence -->
+<section class="bg-surface-container-low py-16 md:py-[120px]" id="visual-evidence">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="max-w-2xl mb-10">
+<p class="font-label-md text-label-md text-secondary mb-3" data-i18n="evidence_eyebrow">ARTIFACT &amp; INTERFACE</p>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-4" data-i18n="evidence_title">
+            Visual Evidence
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant" data-i18n="evidence_intro">
+            The complete Inclusive by Design showcase interface, pairing editorial typography with interactive WCAG 2.2 AA validation tools.
+          </p>
+</div>
+<figure class="bg-surface-container-lowest p-4 md:p-8 rounded-xl border border-outline-variant/80">
+<div class="overflow-hidden rounded-lg border border-outline-variant/50 bg-surface">
+<img loading="lazy" alt="Inclusive by Design WCAG 2.2 AA Accessibility Showcase full interface" class="w-full h-auto object-cover block" src="../assets/img/inclusive-overview.webp">
+</div>
+<figcaption class="mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-outline-variant/40">
+<p class="font-body-md text-body-md text-on-surface-variant" data-i18n="evidence_caption">
+              Figure 1.0 — Full-page architecture of the Inclusive by Design living laboratory, featuring the Accessible Colour Palette, Interactive Component Playground, and Accessibility Labs.
+            </p>
+<span class="font-caption text-caption text-secondary shrink-0">WCAG 2.2 AA Verified</span>
+</figcaption>
+</figure>
+</div>
+</section>
+<!-- Leadership / Impact Summary -->
+<section class="py-16 md:py-[120px]" id="leadership">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="bg-primary text-on-primary rounded-xl p-8 md:p-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-8">
+<p class="font-label-md text-label-md text-primary-fixed mb-3" data-i18n="impact_eyebrow">DESIGN LEADERSHIP &amp; OUTCOME</p>
+<h2 class="font-headline-md text-headline-md text-on-primary mb-4" data-i18n="impact_title">
+              Accessibility as a foundational design discipline, not an afterthought.
+            </h2>
+<p class="font-body-lg text-body-lg text-primary-fixed/90" data-i18n="impact_desc">
+              By stripping away visual styling with Visual Blackout mode and relying strictly on semantic HTML5, teams gain immediate empathy for assistive technology users.
+            </p>
+</div>
+<div class="lg:col-span-4 flex lg:justify-end">
+<a class="inline-flex items-center gap-2 bg-surface text-primary px-6 py-3 rounded font-label-md text-label-md hover:opacity-90 transition-all" href="#work">
+<span data-i18n="back_top">Back to Top</span>
+<span aria-hidden="true" class="material-symbols-outlined text-lg">arrow_upward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest full-width py-16 md:py-section-gap flat no shadows" id="contact">
+<div class="flex flex-col md:flex-row justify-between items-start w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto gap-element-gap">
+<div>
+<p class="font-headline-sm text-headline-sm text-primary mb-2">Sameer Mishra</p>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Sameer Mishra. Stockholm, Sweden.</p>
+</div>
+<div class="flex items-center gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors transition-all duration-200" href="https://www.linkedin.com/in/sameer-mishra-8378b431/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors transition-all duration-200" href="../about.html">Contact</a>
+</div>
+</div>
+</footer>
+<script>
+    const translations = {
+      en: {
+        hero_badge: "WCAG 2.2 AA ACCESSIBILITY SHOWCASE",
+        hero_title: "Inclusive by Design",
+        hero_subtitle: "A living accessibility laboratory demonstrating how semantic HTML5 landmarks, keyboard ergonomics, and WCAG 2.2 AA contrast sustain an entire interface even under a full Visual Blackout mode.",
+        blackout_btn: "Test Visual Blackout Mode",
+        evidence_btn: "View Visual Evidence",
+        meta_role_label: "ROLE",
+        meta_role_val: "Lead Product & Service Designer",
+        meta_framework_label: "FRAMEWORK",
+        meta_standard_label: "STANDARD",
+        meta_stack_label: "ARCHITECTURE",
+        meta_stack_val: "Native HTML5 & Semantic Primitives",
+        blackout_active_title: "Visual Blackout Active",
+        blackout_active_desc: "Screen is blacked out. Use Tab, Enter, or your screen reader to navigate.",
+        blackout_exit: "Restore Visuals",
+        keys_eyebrow: "IBM ENTERPRISE DESIGN THINKING",
+        keys_title: "The Keys",
+        keys_intro: "Aligning multidisciplinary engineering and design around measurable human outcomes rather than compliance checklists.",
+        hills_title: "Hills",
+        hills_desc: "Prove that digital experiences remain 100% operable and understandable without sight, using native web primitives without heavy frameworks.",
+        hills_tag: "Outcome: Zero-sight operability",
+        sponsor_title: "Sponsor Users",
+        sponsor_desc: "Screen reader users (VoiceOver, NVDA, Narrator, TalkBack) and keyboard-only navigators who rely on predictable focus order and landmarks.",
+        sponsor_tag: "Co-creation: Assistive tech users",
+        playbacks_title: "Playbacks",
+        playbacks_desc: "Validated interactive Accessibility Labs: Keyboard & Focus Inspector, 200% Text Reflow, Reduced Motion & Live Regions, and Contrast Comparison.",
+        playbacks_tag: "Validation: 4 Interactive Labs",
+        loop_eyebrow: "CONTINUOUS ITERATION",
+        loop_title: "The Loop: Observe → Reflect → Make",
+        loop_intro: "Moving from automated audit scores to genuine human-centric usability through empirical observation and rapid prototyping.",
+        observe_title: "Observe",
+        observe_desc: "Many \"accessible\" sites pass automated Lighthouse checks yet fail real-world screen reader and keyboard-only testing due to broken focus traps and missing landmarks.",
+        reflect_title: "Reflect",
+        reflect_desc: "Built a hands-on playground with native <details>, ARIA live regions, 44px touch targets, and a Visual Experience blackout toggle to test ergonomics firsthand.",
+        make_title: "Make",
+        make_desc: "Delivered a high-contrast editorial showcase featuring live contrast ratio badges, keyboard-navigable tabs, and an interactive guided tour.",
+        evidence_eyebrow: "ARTIFACT & INTERFACE",
+        evidence_title: "Visual Evidence",
+        evidence_intro: "The complete Inclusive by Design showcase interface, pairing editorial typography with interactive WCAG 2.2 AA validation tools.",
+        evidence_caption: "Figure 1.0 — Full-page architecture of the Inclusive by Design living laboratory, featuring the Accessible Colour Palette, Interactive Component Playground, and Accessibility Labs.",
+        impact_eyebrow: "DESIGN LEADERSHIP & OUTCOME",
+        impact_title: "Accessibility as a foundational design discipline, not an afterthought.",
+        impact_desc: "By stripping away visual styling with Visual Blackout mode and relying strictly on semantic HTML5, teams gain immediate empathy for assistive technology users.",
+        back_top: "Back to Top"
+      },
+      sv: {
+        hero_badge: "WCAG 2.2 AA TILLGÄNGLIGHETSLABORATORIUM",
+        hero_title: "Inkluderande genom Design",
+        hero_subtitle: "Ett levande tillgänglighetslaboratorium som visar hur semantiska HTML5-landmärken, tangentbordsergonomi och WCAG 2.2 AA-kontrast bär upp ett helt gränssnitt även i fullständigt mörkläggningsläge (Visual Blackout).",
+        blackout_btn: "Testa Mörkläggningsläge",
+        evidence_btn: "Visa Visuellt Underlag",
+        meta_role_label: "ROLL",
+        meta_role_val: "Lead Product & Service Designer",
+        meta_framework_label: "RAMVERK",
+        meta_standard_label: "STANDARD",
+        meta_stack_label: "ARKITEKTUR",
+        meta_stack_val: "Inbyggd HTML5 & Semantiska Primitiver",
+        blackout_active_title: "Mörkläggningsläge Aktivt",
+        blackout_active_desc: "Skärmen är mörklagd. Använd Tab, Enter eller din skärmläsare för att navigera.",
+        blackout_exit: "Återställ Grafik",
+        keys_eyebrow: "IBM ENTERPRISE DESIGN THINKING",
+        keys_title: "Nycklarna (The Keys)",
+        keys_intro: "Att samordna tvärfunktionella team kring mätbara mänskliga resultat snarare än enbart checklistor för regelefterlevnad.",
+        hills_title: "Hills (Mål)",
+        hills_desc: "Bevisa att digitala upplevelser förblir 100 % användbara och begripliga utan syn, med hjälp av webbens egna primitiver utan tunga ramverk.",
+        hills_tag: "Resultat: Användbarhet utan syn",
+        sponsor_title: "Sponsor Users (Nyckelanvändare)",
+        sponsor_desc: "Skärmläsaranvändare (VoiceOver, NVDA, Narrator, TalkBack) och tangentbordsnavigatörer som förlitar sig på förutsägbar fokusordning och landmärken.",
+        sponsor_tag: "Samskapande: Hjälpmedelsanvändare",
+        playbacks_title: "Playbacks (Återkoppling)",
+        playbacks_desc: "Validerade interaktiva tillgänglighetslabb: Tangentbords- & Fokusinspektör, 200 % Textomflöde, Minskad Rörelse & Live-regioner samt Kontrastjämförelse.",
+        playbacks_tag: "Validering: 4 Interaktiva Labb",
+        loop_eyebrow: "KONTINUERLIG ITERATION",
+        loop_title: "Loopen: Observera → Reflektera → Skapa",
+        loop_intro: "Att gå från automatiserade granskningspoäng till verklig användbarhet genom empirisk observation och snabb prototypning.",
+        observe_title: "Observera",
+        observe_desc: "Många \"tillgängliga\" webbplatser klarar automatiserade Lighthouse-tester men misslyckas i verkliga skärmläsar- och tangentbordstester på grund av trasiga fokusfällor och saknade landmärken.",
+        reflect_title: "Reflektera",
+        reflect_desc: "Byggde en praktisk testmiljö med inbyggda <details>-element, ARIA live-regioner, 44px tryckytor och ett mörkläggningsläge för att testa ergonomin direkt.",
+        make_title: "Skapa",
+        make_desc: "Levererade en högkontrast-utställning med direkta kontrastförhållanden, tangentbordsnavigerbara flikar och en interaktiv guidad tur.",
+        evidence_eyebrow: "ARTEFAKT & GRÄNSSNITT",
+        evidence_title: "Visuellt Underlag",
+        evidence_intro: "Hela gränssnittet för Inclusive by Design, där redaktionell typografi kombineras med interaktiva WCAG 2.2 AA-valideringsverktyg.",
+        evidence_caption: "Figur 1.0 — Helsidesarkitektur för det levande laboratoriet Inclusive by Design, med tillgänglig färgpalett, interaktiv komponentlekplats och tillgänglighetslabb.",
+        impact_eyebrow: "DESIGNLEDARSKAP & RESULTAT",
+        impact_title: "Tillgänglighet som en grundläggande designdisziplin, inte en eftertanke.",
+        impact_desc: "Genom att ta bort all visuell styling med mörkläggningsläget och enbart förlita sig på semantisk HTML5 får team omedelbar empati för användare av hjälpmedel.",
+        back_top: "Tillbaka till toppen"
+      }
+    };
+
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      const elements = document.querySelectorAll('[data-i18n]');
+      elements.forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang] && translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+
+      const btnEn = document.getElementById('lang-en');
+      const btnSv = document.getElementById('lang-sv');
+
+      if (lang === 'en') {
+        btnEn.className = "px-2.5 py-1 rounded font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer";
+        btnEn.setAttribute('aria-pressed', 'true');
+        btnSv.className = "px-2.5 py-1 rounded font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all cursor-pointer";
+        btnSv.setAttribute('aria-pressed', 'false');
+      } else {
+        btnSv.className = "px-2.5 py-1 rounded font-label-md text-label-md bg-primary text-on-primary transition-all cursor-pointer";
+        btnSv.setAttribute('aria-pressed', 'true');
+        btnEn.className = "px-2.5 py-1 rounded font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all cursor-pointer";
+        btnEn.setAttribute('aria-pressed', 'false');
+      }
+    }
+
+    function toggleBlackout() {
+      const body = document.body;
+      const banner = document.getElementById('blackout-banner');
+      const btn = document.getElementById('blackout-toggle');
+      const isBlackout = body.classList.toggle('visual-blackout');
+      btn.setAttribute('aria-pressed', isBlackout ? 'true' : 'false');
+      if (isBlackout) {
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+  </script>
+<script src="../assets/js/site.js"></script>
+</body></html>
